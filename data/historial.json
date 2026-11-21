@@ -243,6 +243,12 @@
     "precioTxt": "Gratis · Pro 15 $/mes (pago anual) · Team 25 $/mes (pago anual) · Enterprise a medida",
     "gratisTipo": "limitado",
     "gratisTxt": "Gratis con el modelo rápido «Express» y preguntas básicas limitadas; sin modelos premium ni el agente de investigación."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis · Pro 15 $/mes (pago anual; 19,99 $/mes en la App Store) · Team 25 $/mes (pago anual) · Enterprise a medida",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Preguntas básicas limitadas, hasta 5 archivos de 5 MB y sin modelos premium."
    }
   ],
   "chat-21": [
@@ -265,6 +271,12 @@
     "precioTxt": "Gratis",
     "gratisTipo": "libre",
     "gratisTxt": "Gratis."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis",
+    "gratisTipo": "libre",
+    "gratisTxt": "Gratis en la web y en la app (iPhone y Android), sin planes de pago."
    }
   ],
   "chat-23": [
@@ -713,6 +725,12 @@
     "precioTxt": "Gratis · modelo abierto",
     "gratisTipo": "libre",
     "gratisTxt": "Gratis como modelo abierto."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis · modelo abierto",
+    "gratisTipo": "libre",
+    "gratisTxt": "Demo web gratis; el modelo es abierto, pero instalarlo en tu ordenador exige hardware de servidor."
    }
   ],
   "video-01": [
@@ -1159,6 +1177,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Pocas generaciones gratis al mes."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis · Solo 12 $/mes · Session 30 $/mes · Producer 90 $/mes · Studio 199 $/mes",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Plan gratis con pocos créditos (no publican la cifra); se permite el uso comercial en todos los planes."
    }
   ],
   "musica-11": [
@@ -1257,6 +1281,12 @@
     "precioTxt": "Licencia de pago",
     "gratisTipo": "prueba",
     "gratisTxt": "Prueba temporal; licencia de pago."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Licencia de pago único: Elements 55 $ · Standard 219 $ · Advanced 499 $ · o suscripción iZotope Plus 15 $/mes (150 $/año) · iZotope Pro 25 $/mes (250 $/año)",
+    "gratisTipo": "prueba",
+    "gratisTxt": "Prueba gratis de 7 días en las suscripciones; el plugin Ozone Imager es gratis."
    }
   ],
   "musica-21": [
@@ -1279,6 +1309,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Uso gratis limitado."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis · Starter 10 $/mes · Producer 30 $/mes · Professional 60 $/mes (hasta 47 % menos con pago anual)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "15 minutos de conversión de voz, sin voces propias guardadas y sin minutos de descarga."
    }
   ],
   "musica-23": [
@@ -1625,6 +1661,12 @@
     "precioTxt": "Gratis · Pro de pago",
     "gratisTipo": "util",
     "gratisTxt": "Algunas voces gratis que rotan."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis · Pro de pago (el precio se ve en la app y cambia según el país) · soundboards premium aparte",
+    "gratisTipo": "util",
+    "gratisTxt": "Una selección de voces que cambia cada día y 1 soundboard con huecos limitados; sin VoiceLab."
    }
   ],
   "voz-25": [
@@ -1669,6 +1711,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Pocos minutos gratis."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis limitado · Basic 24 $/mes · Pro 24 $/mes el primer año (con un 50 % de descuento) · Pro+ 75 $/mes · Enterprise a medida (por persona, solo pago anual)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Prueba de Pro durante 14 días y después un plan gratis con funciones limitadas."
    }
   ],
   "voz-29": [
@@ -1793,6 +1841,12 @@
     "precioTxt": "Gratis (1 M de tokens/mes) · Lite 9 $/mes (solo modelos abiertos) · Pro 25 $/mes · Teams 30 $/mes por persona",
     "gratisTipo": "limitado",
     "gratisTxt": "1 millón de tokens al mes, con un máximo de 300.000 al día."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis (1 M de tokens/mes) · Lite 9 $/mes (solo modelos abiertos) · Pro 25 $/mes · Teams 30 $/mes por persona",
+    "gratisTipo": "limitado",
+    "gratisTxt": "1 millón de tokens al mes (máximo 300.000 al día) y hasta 3 colaboradores por proyecto."
    }
   ],
   "codigo-10": [
@@ -1937,6 +1991,12 @@
     "precioTxt": "Gratis · código abierto",
     "gratisTipo": "libre",
     "gratisTxt": "Gratis y de código abierto."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis · código abierto",
+    "gratisTipo": "libre",
+    "gratisTxt": "La extensión para VS Code y JetBrains es gratis y de código abierto si usas tus propias claves de IA o modelos locales."
    }
   ],
   "codigo-22": [
@@ -2209,6 +2269,12 @@
     "precioTxt": "Suscripción",
     "gratisTipo": "prueba",
     "gratisTxt": "Prueba corta; suscripción."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis limitado · Premium de pago (en la App Store de EE. UU., 9,99 $/mes; hay planes trimestrales y anuales y el precio cambia según tienda y oferta)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Unas pocas conversaciones al día con el tutor de IA."
    }
   ],
   "estudio-14": [
@@ -2265,6 +2331,12 @@
     "precioTxt": "Gratis · Plus de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "100 créditos al día para resolver ejercicios (se reinician a medianoche); respuestas avanzadas limitadas."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis · Plus 11,99 $/mes · 31,99 $ cada 3 meses · 99,99 $/año (precios de la App Store)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "100 créditos al día para resolver ejercicios (se reinician a medianoche) y pocas respuestas avanzadas."
    }
   ],
   "estudio-18": [
@@ -2387,6 +2459,12 @@
     "precioTxt": "Gratis limitado · Prime de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Correcciones gratis limitadas."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis limitado · Prime 25 $/mes (12 $/mes con pago anual, 144 $/año) · Pro 59 $/mes (29 $/mes con pago anual, 348 $/año)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Según su blog: 200 sugerencias de lenguaje, citas ilimitadas y 5 usos al día de las funciones de IA."
    }
   ],
   "estudio-28": [
@@ -2615,6 +2693,12 @@
     "precioTxt": "Gratis (Starter, 500 créditos de IA al mes) · Professional 16 $/mes · Organization 55 $/mes · Enterprise 90 $/mes (por persona)",
     "gratisTipo": "limitado",
     "gratisTxt": "IA limitada en planes gratis."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis (Starter, 500 créditos de IA al mes) · Professional 16 $/mes · Organization 55 $/mes · Enterprise 90 $/mes (por persona)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Plan Starter gratis con 500 créditos de IA al mes (máximo 150 al día) y 3 proyectos."
    }
   ],
   "trabajo-16": [
@@ -2673,6 +2757,12 @@
     "precioTxt": "Complemento de pago",
     "gratisTipo": "no",
     "gratisTxt": "Complemento de pago sobre ClickUp."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "La IA va incluida en los planes de pago (por persona, pago anual): Core 9 $/mes · Business 17 $/mes · Max 100 $/mes · Enterprise a medida · créditos extra 10 $ por 10.000",
+    "gratisTipo": "no",
+    "gratisTxt": "El plan gratis de ClickUp no incluye la IA (ni modelos Brain ni créditos de IA)."
    }
   ],
   "trabajo-21": [
@@ -2681,6 +2771,12 @@
     "precioTxt": "Planes de pago",
     "gratisTipo": "prueba",
     "gratisTxt": "Prueba de 7 días."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Pro 69 $/mes por persona (59 $ con pago anual) · Business a medida (contrato anual)",
+    "gratisTipo": "prueba",
+    "gratisTxt": "Prueba gratis de Pro durante 7 días."
    }
   ],
   "trabajo-22": [
@@ -2753,6 +2849,12 @@
     "precioTxt": "Gratis · Premium de pago",
     "gratisTipo": "util",
     "gratisTxt": "Parafraseo gratis con límite de palabras."
+   },
+   {
+    "fecha": "2026-11-22",
+    "precioTxt": "Gratis · Premium 19,95 $/mes · 39,95 $ cada 3 meses · 99,95 $/año (8,33 $/mes) · Team con presupuesto",
+    "gratisTipo": "util",
+    "gratisTxt": "Parafraseo de hasta 125 palabras en 2 modos, resúmenes de hasta 1.200 palabras, corrector básico y 3 usos del «humanizador»."
    }
   ],
   "trabajo-28": [
