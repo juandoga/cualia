@@ -201,6 +201,12 @@
     "precioTxt": "Incluido con Prime (según país)",
     "gratisTipo": "no",
     "gratisTxt": "Incluido con Amazon Prime donde está disponible; sin versión gratis aparte."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Incluido con Amazon Prime · sin Prime 22,99 €/mes en España (19,99 $/mes en EE. UU.) · en España, gratis mientras dura el acceso anticipado (por invitación)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "En España es gratis durante el acceso anticipado, por invitación; en EE. UU. hay chat de texto gratis con límites en Alexa.com."
    }
   ],
   "chat-18": [
@@ -313,6 +319,12 @@
     "precioTxt": "Gratis con límites · suscripción de pago (precio no publicado en la web oficial)",
     "gratisTipo": "limitado",
     "gratisTxt": "Se puede usar gratis con límites de uso (la web no da la cifra)."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Gratis con límites · suscripción de pago (precio no publicado en la web oficial)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Se puede usar gratis hasta ciertos límites de uso (la web no da la cifra)."
    }
   ],
   "chat-26": [
@@ -625,6 +637,12 @@
     "precioTxt": "Incluido en Luma",
     "gratisTipo": "limitado",
     "gratisTxt": "Pocos créditos gratis."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Sin plan gratis (solo créditos de prueba) · Plus 30 $/mes (25 $/mes con pago anual) · Pro 90 $/mes (75 $ anual) · Ultra 300 $/mes (250 $ anual) · Team y Enterprise a consultar",
+    "gratisTipo": "prueba",
+    "gratisTxt": "No hay plan gratis: todos los planes traen algunos créditos de prueba (Luma no dice cuántos)."
    }
   ],
   "imagen-23": [
@@ -703,6 +721,12 @@
     "precioTxt": "Gratis limitado",
     "gratisTipo": "limitado",
     "gratisTxt": "Uso gratis limitado."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Gratis · Pro 15 $/mes (12 $/mes con pago anual) · Pro Plus 45 $/mes (36 $/mes anual)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "5 imágenes cada 3 horas con su modelo propio, unas 3 imágenes al mes con otros modelos y 2 descargas al día; permite uso comercial."
    }
   ],
   "imagen-29": [
@@ -1005,6 +1029,12 @@
     "precioTxt": "Según plataforma",
     "gratisTipo": "prueba",
     "gratisTxt": "Depende de la plataforma que lo ofrezca."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Gratis (Free) · Standard y Pro con pago mensual o anual (la web no muestra el precio sin entrar) · API en Alibaba Cloud desde 0,07 $ por segundo de vídeo (480P)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Tiene plan Free en happyhorse.com (no indica cuántos créditos); en la API de Alibaba Cloud regalan 10 segundos de vídeo válidos 90 días."
    }
   ],
   "video-24": [
@@ -1097,6 +1127,12 @@
     "precioTxt": "Planes de pago",
     "gratisTipo": "prueba",
     "gratisTxt": "Pocos minutos de prueba."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Prueba gratis 3 min (7 días) · Creator 39 $/mes (329 $/año) · Creator Pro 99 $/mes (799 $/año) · Business 249 $/mes (1.999 $/año) · Enterprise a medida",
+    "gratisTipo": "prueba",
+    "gratisTxt": "Prueba gratis de 3 minutos de vídeo durante 7 días, sin tarjeta."
    }
   ],
   "musica-01": [
@@ -1169,6 +1205,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Uso gratis limitado."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Gratis (Ambassador) · Creator 14 $/mes · Pro 39 $/mes · Ultra 89 $/mes (precio por mes con pago anual)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "25 canciones y 5 descargas en MP3 al mes, con marca de agua audible, mencionando a Mubert y sin uso comercial."
    }
   ],
   "musica-10": [
@@ -2049,6 +2091,12 @@
     "precioTxt": "Gratis · planes de pago",
     "gratisTipo": "util",
     "gratisTxt": "Gratis para uso individual limitado."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Prueba 14 días · Pro Team 30, 60 o 240 $/mes (créditos compartidos por todo el equipo) · Enterprise a medida",
+    "gratisTipo": "prueba",
+    "gratisTxt": "Prueba de 14 días sin tarjeta; gratis para proyectos de código abierto que lo soliciten."
    }
   ],
   "codigo-27": [
@@ -2385,6 +2433,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Pocas páginas gratis."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Gratis (60 páginas al mes) · Expert (precio poco claro en la web) · Team 49 $/mes por persona · Enterprise a medida",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Plan gratis con 60 páginas de documentos al mes para 1 usuario."
    }
   ],
   "estudio-21": [
@@ -2407,6 +2461,12 @@
     "precioTxt": "Gratis · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Uso gratis limitado."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Gratis · Pro 17,99 $/mes (14,99 $/mes con pago anual) · Max 35,99 $/mes (29,99 $ anual) · Team 26,99 $/mes por persona · Enterprise a medida",
+    "gratisTipo": "util",
+    "gratisTxt": "Búsqueda avanzada ilimitada con anuncios, 1 archivo al día (hasta 25 MB) y créditos limitados para otras funciones."
    }
   ],
   "estudio-23": [
@@ -2415,6 +2475,12 @@
     "precioTxt": "Suscripción",
     "gratisTipo": "prueba",
     "gratisTxt": "Prueba de 30 días; suscripción."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Prueba 30 días · Reader 7,99 $/mes · Readwise completo (Reader + subrayados) 9,99 $/mes (precios con pago anual; también hay pago mensual) · 50 % de descuento para estudiantes",
+    "gratisTipo": "prueba",
+    "gratisTxt": "Prueba gratis de 30 días; después no hay plan gratis."
    }
   ],
   "estudio-24": [
@@ -2423,6 +2489,12 @@
     "precioTxt": "Incluido en cursos",
     "gratisTipo": "limitado",
     "gratisTxt": "Solo dentro de cursos de Coursera."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Gratis en la vista previa de los cursos · Coursera Plus 59 $/mes o 399 $/año",
+    "gratisTipo": "limitado",
+    "gratisTxt": "El tutor funciona en la vista previa gratuita de los cursos (normalmente el primer módulo), cuando el curso lo tiene."
    }
   ],
   "estudio-25": [
@@ -2699,6 +2771,12 @@
     "precioTxt": "Gratis (Starter, 500 créditos de IA al mes) · Professional 16 $/mes · Organization 55 $/mes · Enterprise 90 $/mes (por persona)",
     "gratisTipo": "limitado",
     "gratisTxt": "Plan Starter gratis con 500 créditos de IA al mes (máximo 150 al día) y 3 proyectos."
+   },
+   {
+    "fecha": "2026-11-29",
+    "precioTxt": "Gratis (Starter, 500 créditos de IA al mes) · Professional 16 $/mes · Organization 55 $/mes (pago anual) · Enterprise 90 $/mes (pago anual) · precios por persona con asiento completo",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Plan Starter gratis con 500 créditos de IA al mes (máximo 150 al día)."
    }
   ],
   "trabajo-16": [
