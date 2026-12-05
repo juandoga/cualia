@@ -1,13 +1,93 @@
 {
  "meta": {
-  "ultimaRevision": "2026-11-29",
-  "proximaRevision": "2026-12-06",
+  "ultimaRevision": "2026-12-06",
+  "proximaRevision": "2026-12-13",
   "frecuencia": "semanal",
   "totalFichas": 240,
   "nombre": "Cualia",
   "formulaNota": "calidad×4 + versatilidad×2 + facilidad×2 + precio×2"
  },
  "novedades": [
+  {
+   "fecha": "2026-12-06",
+   "ia": "Cualia",
+   "texto": "Revisión: 13 fichas verificadas con fuentes oficiales (Scite, Scholarcy, Talkpal, Motion, Wordtune, Boomy, Musicfy, MusicGen, Magenta RealTime 2, Amazon Polly y Tabnine, más los cierres de Soundful y Samplab), Cursor pasa a Grok Build, Flux.2 Pro pasa a FLUX 3.1, precios de Claude corregidos y novedades de ChatGPT, Claude, Gemini, Copilot, Gamma, Notion, Zapier, n8n, Character.AI, Fish Audio, ElevenLabs, Suno y más."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Grok Build (antes Cursor)",
+   "texto": "Cursor pasa a llamarse Grok Build. Los precios no cambian; en Premium y superiores los modelos de otras empresas se pagan aparte."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Claude",
+   "texto": "Claude Design y Claude Science pasan a estar dentro de Claude, y ya se puede hablar con Claude desde el Apple Watch. Precios corregidos: Max 100 $/mes y Ultra 200 $/mes."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "ChatGPT",
+   "texto": "Los «dots», agentes que trabajan en segundo plano, llegan al plan Plus en todo el mundo."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Gemini",
+   "texto": "Gemini 4 Live: la voz de Gemini responde mucho más rápido y traduce conversaciones en más de 70 idiomas."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "FLUX 3.1",
+   "texto": "Black Forest Labs lanza FLUX 3.1, su modelo de imagen más rápido, con edición por zonas y 4K. La ficha cambia de nombre (antes Flux.2 Pro)."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Gamma",
+   "texto": "El plan Plus pasa a 1.500 créditos al mes y llegan las «diapositivas de imagen»."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Notion AI",
+   "texto": "Llega Notion Notetaker para transcribir y resumir reuniones (Business y Enterprise)."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Zapier",
+   "texto": "Claude o ChatGPT ya pueden crear automatizaciones de Zapier por ti (beta)."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "n8n",
+   "texto": "n8n 3 es ya la versión estable; si lo instalas tú, ahora solo funciona con Docker."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Character.AI",
+   "texto": "La subasta de Character.AI la gana Smirks and Pangs; falta la aprobación del juez. La app sigue funcionando."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Fish Audio",
+   "texto": "Nuevo modelo de voz S3 Pro, con mejor pronunciación y 68 idiomas."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Voz de ChatGPT",
+   "texto": "El 11 dic desaparecen los modos de voz «Avanzado» y «Estándar»; todo pasa a GPT-Live."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Soundful",
+   "texto": "Soundful Studio ha dejado de estar disponible para el público. Ficha marcada como cerrada."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Samplab",
+   "texto": "Samplab cerró tras su compra por Apple. Ficha marcada como cerrada."
+  },
+  {
+   "fecha": "2026-12-06",
+   "ia": "Suno",
+   "texto": "Ya puedes remezclar más de 40 villancicos clásicos cambiando el estilo o la letra."
+  },
   {
    "fecha": "2026-11-29",
    "ia": "Cualia",
@@ -227,86 +307,6 @@
    "fecha": "2026-11-10",
    "ia": "Claude",
    "texto": "Llegan en beta Claude Sheets y Whiteboards en los planes de pago; Dashboards pasa a llamarse Claude Data."
-  },
-  {
-   "fecha": "2026-11-10",
-   "ia": "Gemini",
-   "texto": "Gemini 4 Carbon, el modelo más potente de Google, llega a la app para suscriptores Ultra."
-  },
-  {
-   "fecha": "2026-11-10",
-   "ia": "Adobe Firefly",
-   "texto": "Adobe MAX: nuevas herramientas para retocar fotos, Firefly Design en beta y más modelos de otras empresas."
-  },
-  {
-   "fecha": "2026-11-10",
-   "ia": "Adobe Firefly (vídeo)",
-   "texto": "El editor de vídeo de Firefly ya deja montar un vídeo completo por escenas, con subtítulos y transiciones (beta)."
-  },
-  {
-   "fecha": "2026-11-10",
-   "ia": "n8n",
-   "texto": "Presenta Nod, un agente gratis y de código abierto para Mac y Windows (versión de prueba)."
-  },
-  {
-   "fecha": "2026-11-10",
-   "ia": "v0",
-   "texto": "Ya puedes conectar ChatGPT Business para que ciertas respuestas no gasten créditos de v0."
-  },
-  {
-   "fecha": "2026-11-09",
-   "ia": "Claude",
-   "texto": "Nuevo modelo Claude Fable 5.2, más rápido y mejor programando, en todos los planes."
-  },
-  {
-   "fecha": "2026-11-09",
-   "ia": "ElevenLabs",
-   "texto": "Scribe v3: nuevo modelo para pasar voz a texto, también en directo."
-  },
-  {
-   "fecha": "2026-11-07",
-   "ia": "Cualia",
-   "texto": "Revisión: 17 fichas verificadas con fuentes oficiales (Runway, Midjourney, Kling, Kapwing, LTX Studio, Deepgram, AssemblyAI y más), precios y plan gratis corregidos en 18 fichas y novedades de ChatGPT, Claude, Cursor, GitHub Copilot, Suno, ElevenLabs y Duolingo."
-  },
-  {
-   "fecha": "2026-11-06",
-   "ia": "Suno",
-   "texto": "Nuevo reto diario: una idea de canción cada día, en todos los planes."
-  },
-  {
-   "fecha": "2026-11-06",
-   "ia": "Cursor",
-   "texto": "Ya puedes hablar por voz con los agentes de programación."
-  },
-  {
-   "fecha": "2026-11-05",
-   "ia": "Cursor",
-   "texto": "Crea apps y publícalas con un enlace, con alojamiento y base de datos incluidos (planes de pago)."
-  },
-  {
-   "fecha": "2026-11-05",
-   "ia": "Claude",
-   "texto": "En beta y solo en EE. UU.: conecta tus cuentas del banco y pregúntale por tus gastos (planes de pago)."
-  },
-  {
-   "fecha": "2026-11-05",
-   "ia": "Meta AI",
-   "texto": "La app Muse de Meta estrena conversaciones por voz y avatares expresivos, primero en EE. UU."
-  },
-  {
-   "fecha": "2026-11-04",
-   "ia": "GPT Image 2",
-   "texto": "Llega GPT Image 2.6: GIF animados, imágenes de referencia guardadas y un 50 % más rápido."
-  },
-  {
-   "fecha": "2026-11-04",
-   "ia": "Suno",
-   "texto": "Puedes empezar una canción desde un archivo MIDI (Pro y Premier)."
-  },
-  {
-   "fecha": "2026-11-04",
-   "ia": "GitHub Copilot",
-   "texto": "Llega en prueba a Xcode. El 16 de noviembre se retiran algunos modelos antiguos."
   }
  ],
  "cats": [
@@ -331,10 +331,10 @@
       "Resumir un PDF",
       "Planificar un viaje"
      ],
-     "novedad": "26-27 nov 2026 (según la prensa, citando a un ingeniero de OpenAI): tras corregir un error de cobro, los límites de GPT-6.2 se agotan antes (un 40 % antes con Astra y un 25 % con Sol); dan un reinicio de uso extra. 17 nov 2026: llegan GPT-6.2 Astra (el más potente) y GPT-6.2 Sol (más rápido), en vista previa en ChatGPT Work y Codex para Plus, Pro y empresas. 4 nov 2026: Images 2.6 en ChatGPT: imágenes un 50 % más rápidas, GIF animados y fotos de referencia guardadas (tú, tu mascota) para reutilizarlas. 7 oct 2026: llega GPT-6 a ChatGPT, con respuestas que mezclan texto, gráficos y elementos interactivos (Sol en planes de pago; Luna en Gratis y Go desde el 8 oct). 29 sept (DevDay): «dots», agentes en segundo plano solo en Pro y Business Premium.",
+     "novedad": "2 dic 2026: los «dots» (agentes que trabajan en segundo plano) llegan también a Plus en todo el mundo, incluida la UE; lo que hacen gasta del uso de tu plan. 26-27 nov 2026 (según la prensa): los límites de GPT-6.2 se agotan antes tras corregir un error de cobro. 17 nov 2026: llegan GPT-6.2 Astra (el más potente) y GPT-6.2 Sol (más rápido) para Plus, Pro y empresas. 4 nov 2026: Images 2.6, imágenes más rápidas y GIF animados.",
      "web": "https://chatgpt.com",
      "verificado": true,
-     "actualizado": "2026-11-29",
+     "actualizado": "2026-12-06",
      "dominio": "chatgpt.com",
      "gratisTipo": "util",
      "gratisTxt": "Chat ilimitado con el modelo básico; límites diarios en el modelo avanzado, imágenes y archivos.",
@@ -392,7 +392,7 @@
      "nombre": "Claude",
      "empresa": "Anthropic",
      "precio": "freemium",
-     "precioTxt": "Gratis · Pro 20 $/mes (17 $/mes en pago anual: 200 $/año) · Max desde 100 $/mes (5x y 20x)",
+     "precioTxt": "Gratis · Pro 20 $/mes (17 $/mes en pago anual: 200 $/año) · Max 100 $/mes · Ultra 200 $/mes",
      "nivel": 1,
      "nota": 94,
      "desc": "Escribe con mucha naturalidad, razona bien con documentos largos y datos, y desde la app crea webs y apps completas sin que sepas programar.",
@@ -402,10 +402,10 @@
       "Analizar un contrato",
       "Crear una pequeña web"
      ],
-     "novedad": "24 nov 2026: en beta, los artefactos se pueden instalar como apps en Mac y Windows, con su icono y avisos. 10 nov 2026: llegan en beta Claude Sheets (hojas de cálculo) y Whiteboards (pizarras) en los planes de pago; los paneles Dashboards pasan a llamarse Claude Data. 9 nov: nuevo modelo Claude Fable 5.2, en todos los planes. 5 nov: en beta y solo en EE. UU., los planes de pago pueden conectar cuentas del banco para preguntarle por sus gastos.",
+     "novedad": "1 dic 2026: Claude Design pasa a estar dentro de Claude (la web aparte cierra el 14 dic) y puedes hablar con Claude desde el Apple Watch. 2 dic: Claude Science se integra en Claude (beta). 24 nov 2026: los artefactos se pueden instalar como apps en Mac y Windows (beta). 10 nov 2026: Claude Sheets y Whiteboards en beta en los planes de pago. 9 nov: nuevo modelo Claude Fable 5.2 en todos los planes.",
      "web": "https://claude.ai",
      "verificado": true,
-     "actualizado": "2026-11-29",
+     "actualizado": "2026-12-06",
      "dominio": "claude.ai",
      "gratisTipo": "util",
      "gratisTxt": "Uso diario con límite de mensajes que se renueva cada pocas horas.",
@@ -469,10 +469,10 @@
       "Preguntar sobre una foto",
       "Organizar el calendario"
      ],
-     "novedad": "10 nov 2026: Gemini 4 Carbon, el modelo más potente de Google, llega a la app para suscriptores Ultra. 17 nov: en cuentas personales los Gems pasan a ser «skills» (los Gems se borran el 17 dic). Desde el 9 oct el plan gratis usa solo Flash-Lite.",
+     "novedad": "2 dic 2026: Gemini 4 Live, una voz mucho más rápida en Gemini Live (empieza a hablar en menos de medio segundo) y con más de 2.000 voces; además, Gemini 4 Live Translate traduce conversaciones en Google Translate (Android e iOS) en más de 70 idiomas. 17 nov: en cuentas personales los Gems pasan a ser «skills» (los Gems se borran el 17 dic). 10 nov 2026: Gemini 4 Carbon llega a la app para suscriptores Ultra.",
      "web": "https://gemini.google.com",
      "verificado": true,
-     "actualizado": "2026-11-14",
+     "actualizado": "2026-12-06",
      "dominio": "gemini.google.com",
      "gratisTipo": "util",
      "gratisTxt": "Desde el 9 de octubre de 2026, lo gratis solo usa el modelo ligero Flash-Lite; Flash y Pro pasan a planes de pago.",
@@ -536,10 +536,10 @@
       "Resumir una reunión de Teams",
       "Redactar en Word"
      ],
-     "novedad": "",
+     "novedad": "1 dic 2026: en Microsoft 365 Premium y Pro (solo EE. UU. y Canadá), Copilot Cowork y Code pasan a tener un límite de uso semanal, y en EE. UU. se pueden comprar créditos extra. El chat gratis y los planes Personal y Family no cambian.",
      "web": "https://copilot.microsoft.com",
      "verificado": true,
-     "actualizado": "2026-09-29",
+     "actualizado": "2026-12-06",
      "dominio": "copilot.microsoft.com",
      "gratisTipo": "util",
      "gratisTxt": "Chat gratis con cuenta Microsoft; dentro de Word y Excel requiere Microsoft 365.",
@@ -585,7 +585,7 @@
       "Entender una noticia",
       "Buscar estudios sobre un tema"
      ],
-     "novedad": "5 oct 2026: «Automations» para tareas que se repiten, gráficos interactivos en las respuestas y creación de vídeo; llegan GPT-6.1 Sol y Claude Opus 5.5.",
+     "novedad": "",
      "web": "https://www.perplexity.ai",
      "verificado": true,
      "actualizado": "2026-10-29",
@@ -784,10 +784,10 @@
       "Buscar en la web",
       "Analizar documentos"
      ],
-     "novedad": "29 oct 2026: Mistral publica en abierto su modelo grande, Mistral Large 4; se puede probar en Vibe Code.",
+     "novedad": "3 dic 2026: «Vibe Slides» crea presentaciones y las exporta a PowerPoint (en Vibe Work). 29 oct 2026: Mistral publica en abierto su modelo grande, Mistral Large 4.",
      "web": "https://chat.mistral.ai",
      "verificado": true,
-     "actualizado": "2026-10-31",
+     "actualizado": "2026-12-06",
      "dominio": "chat.mistral.ai",
      "gratisTipo": "util",
      "gratisTxt": "Mensajes, búsquedas y sesiones de programación limitadas; imágenes básicas y hasta 5 tareas programadas.",
@@ -1444,10 +1444,10 @@
       "Practicar idiomas con un personaje",
       "Inventar una historia con personajes"
      ],
-     "novedad": "14 nov 2026 (según la prensa, citando documentos del juzgado): hay un primer comprador por 10 millones de dólares; la subasta es el 1 dic. La app sigue funcionando.",
+     "novedad": "2 dic 2026: Character.AI anuncia que la subasta de la empresa la gana Smirks and Pangs, que se queda con la app, la web, la marca y los modelos; Disney obtiene una licencia. Falta que lo apruebe el juez (vistas el 7 y 8 dic) y el cierre se espera hacia el 31 dic. Las cuentas siguen funcionando, pero las de menores de 18 años no pasan al nuevo dueño.",
      "web": "https://character.ai",
      "verificado": false,
-     "actualizado": "2026-11-22",
+     "actualizado": "2026-12-06",
      "dominio": "character.ai",
      "gratisTipo": "util",
      "gratisTxt": "Uso gratis con anuncios y esperas.",
@@ -1802,7 +1802,7 @@
      "consumoTxt": "Pagas una cuota al año o una licencia única; si conectas modelos online con tu propia clave, ese servicio te cobra aparte."
     }
    ],
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-12-06",
    "id": "chat",
    "empieza": {
     "titulo": "¿Es tu primera vez? Empieza por una de estas",
@@ -1843,7 +1843,7 @@
       "Crear una ilustración",
       "Probar ideas rápidas"
      ],
-     "novedad": "6 oct 2026: Google lanza Nano Banana 2.1, con imágenes de hasta 4K y nuevos formatos muy alargados; sustituye a Nano Banana 2 en la API y Google lo anuncia también para la app Gemini.",
+     "novedad": "",
      "web": "https://gemini.google.com",
      "verificado": true,
      "actualizado": "2026-10-11",
@@ -1972,10 +1972,10 @@
     },
     {
      "id": "imagen-04",
-     "nombre": "Flux.2 Pro",
+     "nombre": "FLUX 3.1",
      "empresa": "Black Forest Labs",
      "precio": "pago",
-     "precioTxt": "~0,05 $ por imagen (API)",
+     "precioTxt": "Solo API, por imagen: FLUX 3.1 Fast 0,015 $ y Quality 0,030 $ (1 MP; en 4K 0,11 y 0,28 $) · FLUX.2 [pro] 0,03 $ el primer megapíxel",
      "nivel": 2,
      "nota": 70,
      "desc": "El más fiel en fotorrealismo, manos y retratos.",
@@ -1985,10 +1985,10 @@
       "Retratos realistas",
       "Imágenes para un anuncio"
      ],
-     "novedad": "1 oct 2026: FLUX.3 Image ya disponible (en OpenRouter y Krea), hasta 4K y con 10 imágenes de referencia.",
+     "novedad": "3 dic 2026: sale FLUX 3.1 Image, el modelo más rápido de Black Forest Labs para crear y editar imágenes: edita solo la zona que marcas, admite hasta 10 imágenes de referencia y llega a 4K. Hasta el 17 dic, 50 % de descuento. 1 oct 2026: FLUX.3 Image.",
      "web": "https://bfl.ai",
      "verificado": true,
-     "actualizado": "2026-10-29",
+     "actualizado": "2026-12-06",
      "dominio": "bfl.ai",
      "gratisTipo": "prueba",
      "gratisTxt": "Créditos iniciales en su web; luego se paga por imagen.",
@@ -2454,10 +2454,10 @@
       "Dibujo en vivo",
       "Probar estilos de imagen"
      ],
-     "novedad": "",
+     "novedad": "2 dic 2026: Krea Bots, asistentes que hacen trabajos por ti dentro de Krea; solo en los planes Max, Business y Enterprise y gastan las unidades del plan.",
      "web": "https://www.krea.ai",
      "verificado": true,
-     "actualizado": "2026-10-04",
+     "actualizado": "2026-12-06",
      "dominio": "krea.ai",
      "gratisTipo": "limitado",
      "gratisTxt": "100 unidades de cálculo al día para crear imágenes con Krea 2; sin vídeo ni uso comercial.",
@@ -3236,7 +3236,7 @@
      "consumoTxt": "Gratis en la demo web; Tencent cobra solo por su API para empresas."
     }
    ],
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-12-06",
    "id": "imagen",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
@@ -3888,10 +3888,10 @@
       "Montaje rápido para TikTok",
       "Quitar el fondo de un vídeo"
      ],
-     "novedad": "",
+     "novedad": "30 nov 2026 (según la prensa): el plugin de CapCut ya funciona dentro de ChatGPT en EE. UU.: describes el vídeo, te prepara un borrador y lo terminas en CapCut.",
      "web": "https://www.capcut.com",
      "verificado": true,
-     "actualizado": "2026-10-03",
+     "actualizado": "2026-12-06",
      "dominio": "capcut.com",
      "gratisTipo": "util",
      "gratisTxt": "Editor gratis muy completo; no puedes exportar si usas plantillas, efectos o IA marcados como Pro.",
@@ -4673,7 +4673,7 @@
      "consumoTxt": "Cada plan trae minutos al mes (Creator 25). Doblar gasta 1 minuto por minuto de vídeo y por idioma, y sincronizar labios 3 más; los minutos extra cuestan 3 $ (solo en planes altos)."
     }
    ],
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-12-06",
    "id": "video",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
@@ -4714,10 +4714,10 @@
       "Maqueta de una idea",
       "Jingle"
      ],
-     "novedad": "17 nov 2026: Suno Visuals crea portadas y vídeos cortos (hasta 15 s) a partir de tus canciones; gasta unos créditos nuevos, aparte de los de canciones. 6 nov 2026: «reto diario»: una idea de canción nueva cada día, en todos los planes. 4 nov: puedes empezar una canción desde un archivo MIDI (Pro y Premier). 28 oct 2026: en beta, crear canciones desde Claude o ChatGPT con el conector de Suno (hay que apuntarse; gasta créditos). 15 oct: espacios compartidos para crear en equipo (Pro y Premier).",
+     "novedad": "2 dic 2026: puedes remezclar más de 40 villancicos clásicos en varios idiomas, cambiando estilo o letra (todos los planes). 17 nov 2026: Suno Visuals crea portadas y vídeos cortos de tus canciones (gasta créditos aparte). 6 nov 2026: «reto diario» con una idea de canción cada día. 28 oct 2026: crear canciones desde Claude o ChatGPT (beta).",
      "web": "https://suno.com",
      "verificado": true,
-     "actualizado": "2026-11-22",
+     "actualizado": "2026-12-06",
      "dominio": "suno.com",
      "gratisTipo": "limitado",
      "gratisTxt": "Unas 10 canciones al día, sin uso comercial y con descargas limitadas.",
@@ -4901,10 +4901,10 @@
       "Clonar un estilo vocal",
       "Música para un vídeo de YouTube"
      ],
-     "novedad": "",
+     "novedad": "4 dic 2026: vídeos con letra de temática navideña y nueva opción para crear una canción a partir de una melodía en MIDI. 26 nov: la app muestra cuánto vas a gastar antes de generar.",
      "web": "https://www.mureka.ai",
      "verificado": true,
-     "actualizado": "2026-09-29",
+     "actualizado": "2026-12-06",
      "dominio": "mureka.ai",
      "gratisTipo": "limitado",
      "gratisTxt": "Pocas canciones gratis.",
@@ -5273,11 +5273,11 @@
      ],
      "novedad": "",
      "web": "https://audiocraft.metademolab.com",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "meta.com",
      "gratisTipo": "libre",
-     "gratisTxt": "Gratis como modelo abierto.",
+     "gratisTxt": "Código abierto en GitHub: hay que instalarlo; la web de Meta solo tiene muestras.",
      "plataformas": [
       "escritorio"
      ],
@@ -5300,14 +5300,14 @@
      "afiliado": "",
      "precioMes": 0,
      "consumo": "gratis",
-     "consumoTxt": "No tiene costes ocultos: se puede usar gratis."
+     "consumoTxt": "Sin coste: lo ejecutas en tu propio ordenador (mejor con tarjeta gráfica)."
     },
     {
      "id": "musica-14",
      "nombre": "Boomy",
      "empresa": "Boomy",
      "precio": "freemium",
-     "precioTxt": "Gratis · planes de pago",
+     "precioTxt": "Gratis · Creator 14,99 $/mes (164,89 $/año) · Pro 39 $/mes (439,89 $/año)",
      "nivel": 1,
      "nota": 62,
      "desc": "Crea canciones sencillas y permite distribuirlas.",
@@ -5319,16 +5319,15 @@
      ],
      "novedad": "",
      "web": "https://boomy.com",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "boomy.com",
      "gratisTipo": "util",
-     "gratisTxt": "Gratis con límites.",
+     "gratisTxt": "Editor básico y hasta 25 canciones guardadas.",
      "plataformas": [
-      "web",
-      "movil"
+      "web"
      ],
-     "mejorEn": "movil",
+     "mejorEn": "ordenador",
      "notas": {
       "calidad": 5,
       "facilidad": 10,
@@ -5345,9 +5344,9 @@
      ],
      "slug": "boomy",
      "afiliado": "",
-     "precioMes": null,
+     "precioMes": 13,
      "consumo": "fijo",
-     "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
+     "consumoTxt": "Cuota fija. Creator guarda 500 canciones y permite hasta 15 lanzamientos a plataformas, sin uso comercial; Pro da guardado ilimitado y uso comercial."
     },
     {
      "id": "musica-15",
@@ -5399,47 +5398,48 @@
      "id": "musica-16",
      "nombre": "Soundful",
      "empresa": "Soundful",
-     "precio": "freemium",
-     "precioTxt": "Gratis limitado · planes de pago",
+     "precio": "pago",
+     "precioTxt": "Ya no está disponible",
      "nivel": 1,
-     "nota": 58,
-     "desc": "Genera beats y pistas por género.",
+     "nota": 0,
+     "desc": "CERRADA. Genera beats y pistas por género.",
      "para": "Productores que buscan ideas.",
      "ejemplos": [
       "Beat de hip hop",
       "Base electrónica",
       "Música para un vídeo de YouTube"
      ],
-     "novedad": "",
+     "novedad": "Nov 2026: Soundful Studio deja de estar disponible para el público; la empresa anuncia un «nuevo rumbo». Se sustituirá por otra herramienta.",
      "web": "https://soundful.com",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "soundful.com",
-     "gratisTipo": "limitado",
-     "gratisTxt": "Pocas pistas gratis.",
+     "gratisTipo": "no",
+     "gratisTxt": "Ya no se puede usar: Soundful Studio ha dejado de estar disponible para el público.",
      "plataformas": [
       "web"
      ],
      "mejorEn": "ordenador",
      "notas": {
-      "calidad": 6,
-      "facilidad": 8,
-      "precio": 6,
-      "versatilidad": 3
+      "calidad": 0,
+      "versatilidad": 0,
+      "facilidad": 0,
+      "precio": 0
      },
      "pros": [
       "Beats por género",
       "Rápido"
      ],
      "contras": [
+      "Ya no está disponible para el público",
       "Calidad genérica",
       "Plan gratis corto"
      ],
      "slug": "soundful",
      "afiliado": "",
      "precioMes": null,
-     "consumo": "creditos",
-     "consumoTxt": "Funciona con créditos o descargas limitadas al mes. Si haces muchas canciones, tendrás que comprar más."
+     "consumo": "fijo",
+     "consumoTxt": "Ya no se puede contratar."
     },
     {
      "id": "musica-17",
@@ -5822,7 +5822,7 @@
     },
     {
      "id": "musica-25",
-     "nombre": "Magenta RT",
+     "nombre": "Magenta RealTime 2",
      "empresa": "Google",
      "precio": "gratis",
      "precioTxt": "Gratis · modelo abierto",
@@ -5837,11 +5837,11 @@
      ],
      "novedad": "",
      "web": "https://magenta.tensorflow.org",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "magenta.tensorflow.org",
      "gratisTipo": "libre",
-     "gratisTxt": "Gratis como modelo abierto.",
+     "gratisTxt": "Todo gratis: modelo, librería de Python y app y plugin para Mac con chip Apple.",
      "plataformas": [
       "escritorio"
      ],
@@ -5864,14 +5864,14 @@
      "afiliado": "",
      "precioMes": 0,
      "consumo": "gratis",
-     "consumoTxt": "No tiene costes ocultos: se puede usar gratis."
+     "consumoTxt": "No se paga nada: funciona en tu propio ordenador."
     },
     {
      "id": "musica-26",
      "nombre": "Musicfy",
      "empresa": "Musicfy",
      "precio": "freemium",
-     "precioTxt": "Gratis limitado · planes de pago",
+     "precioTxt": "Gratis limitado · Starter 9,99 $/mes · Professional 24,99 $/mes · Studio 69,99 $/mes (pago anual: 8, 20 y 56 $/mes)",
      "nivel": 1,
      "nota": 52,
      "desc": "Convierte tu voz en la de otro timbre o instrumento.",
@@ -5883,11 +5883,11 @@
      ],
      "novedad": "",
      "web": "https://musicfy.lol",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "musicfy.lol",
      "gratisTipo": "limitado",
-     "gratisTxt": "Pocos usos gratis.",
+     "gratisTxt": "3 conversiones de voz al día y pocas canciones al día, sin uso comercial.",
      "plataformas": [
       "web"
      ],
@@ -5908,9 +5908,9 @@
      ],
      "slug": "musicfy",
      "afiliado": "",
-     "precioMes": null,
+     "precioMes": 9,
      "consumo": "creditos",
-     "consumoTxt": "Funciona con créditos o descargas limitadas al mes. Si haces muchas canciones, tendrás que comprar más."
+     "consumoTxt": "Cupos diarios y mensuales: Starter 200 conversiones al día y 150 canciones al mes; Professional 500 y 400; Studio 1.000 y 1.000. El uso comercial empieza en Professional."
     },
     {
      "id": "musica-27",
@@ -5962,39 +5962,40 @@
      "id": "musica-28",
      "nombre": "Samplab",
      "empresa": "Samplab",
-     "precio": "freemium",
-     "precioTxt": "Gratis limitado · licencia",
+     "precio": "pago",
+     "precioTxt": "Ya no está disponible",
      "nivel": 2,
-     "nota": 54,
-     "desc": "Convierte audio en notas (MIDI) editables.",
+     "nota": 0,
+     "desc": "CERRADA. Convierte audio en notas (MIDI) editables.",
      "para": "Productores.",
      "ejemplos": [
       "Pasar una melodía grabada a MIDI",
       "Sacar los acordes de una canción",
       "Reutilizar una melodía en tu programa de música"
      ],
-     "novedad": "",
+     "novedad": "Oct 2026: Apple compró Samplab y la app cerró (su web redirige a apple.com; fecha de cierre según la prensa: 17 sept 2026). Se sustituirá por otra herramienta.",
      "web": "https://samplab.com",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "samplab.com",
-     "gratisTipo": "limitado",
-     "gratisTxt": "Uso gratis limitado.",
+     "gratisTipo": "no",
+     "gratisTxt": "Ya no se puede usar: la app cerró y su web redirige a Apple.",
      "plataformas": [
       "escritorio"
      ],
      "mejorEn": "ordenador",
      "notas": {
-      "calidad": 7,
-      "facilidad": 5,
-      "precio": 6,
-      "versatilidad": 2
+      "calidad": 0,
+      "versatilidad": 0,
+      "facilidad": 0,
+      "precio": 0
      },
      "pros": [
       "Pasa audio a notas MIDI",
       "Útil para productores"
      ],
      "contras": [
+      "Ya no está disponible para el público",
       "Técnico",
       "Plan gratis corto"
      ],
@@ -6002,7 +6003,7 @@
      "afiliado": "",
      "precioMes": null,
      "consumo": "fijo",
-     "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
+     "consumoTxt": "Ya no se puede contratar."
     },
     {
      "id": "musica-29",
@@ -6097,7 +6098,7 @@
      "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
     }
    ],
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-12-06",
    "id": "musica",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
@@ -6138,10 +6139,10 @@
       "Audiolibro",
       "Doblar al inglés"
      ],
-     "novedad": "16 nov 2026: anuncia la compra de Kotoba, un laboratorio japonés de voz (pendiente de cerrar). 11 nov 2026: anuncia ElevenAI, una app para dictar y tomar notas de reuniones (acceso anticipado gratis). 9 nov: Scribe v3, nuevo modelo para pasar voz a texto, también en directo. 2 nov: SFX v3 pasa a ser el modelo de efectos por defecto.",
+     "novedad": "30 nov 2026: Voiceover Studio desaparece el 4 dic; hay que exportar los proyectos y pasarse a Studio. 16 nov 2026: anuncia la compra de Kotoba, un laboratorio japonés de voz. 11 nov 2026: anuncia ElevenAI, una app para dictar y tomar notas de reuniones. 9 nov: Scribe v3, nuevo modelo para pasar voz a texto.",
      "web": "https://elevenlabs.io",
      "verificado": true,
-     "actualizado": "2026-11-22",
+     "actualizado": "2026-12-06",
      "dominio": "elevenlabs.io",
      "gratisTipo": "limitado",
      "gratisTxt": "Unos 10 minutos de voz al mes, sin uso comercial.",
@@ -6278,10 +6279,10 @@
       "Pensar en voz alta",
       "Preguntar una receta mientras cocinas"
      ],
-     "novedad": "15 oct 2026: nueva versión de la voz (GPT-Live-1.1) con 13 voces nuevas y mejor pronunciación en otros idiomas, como el español de México. Finales de sept: puede usar tus apps conectadas pidiéndote permiso.",
+     "novedad": "11 dic 2026 (anunciado por OpenAI): desaparecen los modos de voz «Avanzado» y «Estándar» y todos pasan a la voz GPT-Live. 15 oct 2026: GPT-Live-1.1, con 13 voces nuevas y mejor pronunciación en otros idiomas.",
      "web": "https://chatgpt.com",
      "verificado": true,
-     "actualizado": "2026-10-29",
+     "actualizado": "2026-12-06",
      "dominio": "chatgpt.com",
      "gratisTipo": "util",
      "gratisTxt": "Conversación por voz gratis con límites diarios.",
@@ -6371,7 +6372,7 @@
       "Personajes",
       "Voz para un anuncio con tono cálido"
      ],
-     "novedad": "Octave 2.",
+     "novedad": "",
      "web": "https://www.hume.ai",
      "verificado": true,
      "actualizado": "2026-10-29",
@@ -6417,10 +6418,10 @@
       "Locuciones baratas",
       "Voces en varios idiomas para un vídeo"
      ],
-     "novedad": "24 nov 2026: lanza agentes de voz (5 $ de saldo de prueba; 0,035 $/min hasta fin de año y 0,07 $/min después) y Live 3, un modelo que escucha y habla a la vez.",
+     "novedad": "2 dic 2026: nuevo modelo principal S3 Pro: pronuncia mejor nombres, números y fechas y admite 68 idiomas; en la API cuesta lo mismo que S2.1 Pro. 24 nov 2026: agentes de voz y Live 3, un modelo que escucha y habla a la vez.",
      "web": "https://fish.audio",
      "verificado": true,
-     "actualizado": "2026-11-29",
+     "actualizado": "2026-12-06",
      "dominio": "fish.audio",
      "gratisTipo": "limitado",
      "gratisTxt": "Uso gratis limitado.",
@@ -6787,10 +6788,10 @@
       "Subtítulos en directo",
       "Pasar a texto notas de voz en una app"
      ],
-     "novedad": "",
+     "novedad": "2 dic 2026: la voz Flux TTS pasa a tener 126 voces en inglés (90 nuevas) y suena más natural; la transcripción Nova-3 mejora en 9 idiomas, entre ellos francés, italiano y alemán de Suiza.",
      "web": "https://deepgram.com",
      "verificado": true,
-     "actualizado": "2026-11-07",
+     "actualizado": "2026-12-06",
      "dominio": "deepgram.com",
      "gratisTipo": "prueba",
      "gratisTxt": "200 $ de crédito gratis que no caduca, sin tarjeta.",
@@ -7111,10 +7112,10 @@
       "Escribir notas hablando",
       "Responder mensajes sin teclear"
      ],
-     "novedad": "24 nov 2026: nuevo modelo de dictado Canto-2, con menos errores (acierta muchos más nombres difíciles) en 14 idiomas; sin cambios de precio. 19 nov 2026: Wispr Flow Notetaker llega al iPhone, gratis: graba conversaciones en persona y te da transcripción y resumen.",
+     "novedad": "3 dic 2026: en iPhone, Notetaker se inicia desde widgets o el botón de Acción y sigue grabando con el móvil bloqueado. 24 nov 2026: nuevo modelo de dictado Canto-2, con menos errores en 14 idiomas. 19 nov 2026: Wispr Flow Notetaker llega al iPhone, gratis.",
      "web": "https://wisprflow.ai",
      "verificado": true,
-     "actualizado": "2026-11-29",
+     "actualizado": "2026-12-06",
      "dominio": "wisprflow.ai",
      "gratisTipo": "limitado",
      "gratisTxt": "2.000 palabras a la semana, sin tarjeta; gratis sin límite para estudiantes.",
@@ -7252,7 +7253,7 @@
       "Transcribir llamadas de clientes",
       "Leer textos en voz alta en una web"
      ],
-     "novedad": "1 oct 2026: nuevos modelos MAI-Transcribe-2 y MAI-Voice-2.1 de Microsoft, número 1 en transcripción según Artificial Analysis.",
+     "novedad": "",
      "web": "https://azure.microsoft.com/products/ai-services/ai-speech",
      "verificado": true,
      "actualizado": "2026-11-07",
@@ -7288,7 +7289,7 @@
      "nombre": "Amazon Polly",
      "empresa": "Amazon",
      "precio": "pago",
-     "precioTxt": "Pago por uso · capa gratis",
+     "precioTxt": "Pago por uso: 4 $ por millón de caracteres (voces estándar) · 16 $ (neurales) · 30 $ (generativas) · 100 $ (formato largo)",
      "nivel": 3,
      "nota": 52,
      "desc": "Texto a voz de Amazon Web Services.",
@@ -7300,11 +7301,11 @@
      ],
      "novedad": "",
      "web": "https://aws.amazon.com/polly/",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "aws.amazon.com",
      "gratisTipo": "util",
-     "gratisTxt": "Capa gratis durante 12 meses.",
+     "gratisTxt": "Cada mes: 5 millones de caracteres con voces estándar, 1 millón con neurales, 500.000 de formato largo y 100.000 de generativas (las tres últimas, solo los primeros 12 meses).",
      "plataformas": [
       "web"
      ],
@@ -7327,7 +7328,7 @@
      "afiliado": "",
      "precioMes": null,
      "consumo": "uso",
-     "consumoTxt": "Se paga según lo que uses (por imagen, por minuto o por texto). El coste real depende de cuánto trabajes con ella."
+     "consumoTxt": "Pagas por la cantidad de texto que conviertes a voz; con un uso normal son céntimos o pocos dólares al mes."
     },
     {
      "id": "voz-27",
@@ -7516,7 +7517,7 @@
      "consumoTxt": "Se paga según lo que uses (por imagen, por minuto o por texto). El coste real depende de cuánto trabajes con ella."
     }
    ],
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-12-06",
    "id": "voz",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
@@ -7593,10 +7594,10 @@
     },
     {
      "id": "codigo-02",
-     "nombre": "Cursor",
+     "nombre": "Grok Build (antes Cursor)",
      "empresa": "Anysphere (SpaceX)",
      "precio": "freemium",
-     "precioTxt": "Gratis · Plus 8 $/mes (solo modelos Grok) · Premium 30 $/mes · Super 100 $/mes · Ultra 200 $/mes (planes de la X Subscription)",
+     "precioTxt": "Gratis · Plus 8 $/mes (solo modelos Grok) · Premium 30 $/mes · Super 100 $/mes · Ultra 200 $/mes (anual: 80, 300, 1.000 y 2.000 $/año) · Teams 30, 100 o 200 $ por puesto/mes",
      "nivel": 2,
      "nota": 78,
      "desc": "Editor de código con IA integrada y varios agentes en paralelo.",
@@ -7606,10 +7607,10 @@
       "Refactorizar",
       "Encontrar y arreglar fallos"
      ],
-     "novedad": "5 nov 2026: «Build Live Apps»: crea apps y publícalas con un enlace, con alojamiento y base de datos incluidos (planes de pago). 6 nov: hablas por voz con los agentes. 12 oct 2026: Cursor se contrata ahora con la X Subscription (junto a Grok y X Premium); quien ya tenía Pro puede mantenerlo. 20 oct: «Agent SDK» para crear y probar tus propios agentes.",
+     "novedad": "30 nov 2026: Cursor pasa a llamarse Grok Build. La app de escritorio es ahora Grok Build y desde el 7 dic se le llama @Build en Slack, GitHub, Linear y Jira. En Premium y superiores los modelos de otras empresas (Claude, Gemini) se pagan aparte con saldo prepago. Quien tenía un plan antiguo (Hobby, Pro, Pro+) puede mantenerlo. 5 nov 2026: «Build Live Apps» para publicar apps con un enlace. 12 oct 2026: se contrata con la X Subscription.",
      "web": "https://cursor.com",
      "verificado": true,
-     "actualizado": "2026-11-07",
+     "actualizado": "2026-12-06",
      "dominio": "cursor.com",
      "gratisTipo": "util",
      "gratisTxt": "Un cupo inicial para los agentes de programación, con límites.",
@@ -7699,10 +7700,10 @@
       "Revisar cambios",
       "Arreglar errores mientras haces otra cosa"
      ],
-     "novedad": "17 nov 2026: GPT-6.2 Astra y GPT-6.2 Sol llegan a Codex (Plus, Pro y empresas); Pro 200 estrena el modo «Ultrafast». 29 sept 2026 (DevDay): entornos en la nube reutilizables entre dispositivos y órdenes por voz.",
+     "novedad": "2 dic 2026: se quitan GPT-5.6 Sol y Terra del selector; desde el 23 dic los hilos antiguos pasan solos a GPT-6.2 Sol y GPT-6.1 Terra. 4 dic: el comando /status muestra tu uso y tus límites en directo. 17 nov 2026: llegan GPT-6.2 Astra y GPT-6.2 Sol (Plus, Pro y empresas).",
      "web": "https://openai.com/codex",
      "verificado": true,
-     "actualizado": "2026-11-22",
+     "actualizado": "2026-12-06",
      "dominio": "openai.com",
      "gratisTipo": "limitado",
      "gratisTxt": "Uso limitado con ChatGPT gratis; más con Plus.",
@@ -7839,10 +7840,10 @@
       "Pedir a varios agentes tareas a la vez",
       "Revisar una app en el navegador integrado"
      ],
-     "novedad": "18 nov 2026: llega Gemini 4 Neon (AI Pro y Ultra), que según Google gasta un 32 % menos por tarea que Carbon. 12 nov 2026: llega Gemini 4 Hydrogen (AI Pro y Ultra) y el modo «Orchestrator», que reparte el trabajo entre modelos para gastar menos cuota.",
+     "novedad": "2 dic 2026: Gemini 4 Live (en prueba) trae un modo de voz para hablar con el agente. 18 nov 2026: llega Gemini 4 Neon (AI Pro y Ultra), que según Google gasta un 32 % menos por tarea que Carbon. 12 nov 2026: Gemini 4 Hydrogen y el modo «Orchestrator», que reparte el trabajo entre modelos.",
      "web": "https://antigravity.google",
      "verificado": true,
-     "actualizado": "2026-11-22",
+     "actualizado": "2026-12-06",
      "dominio": "antigravity.google",
      "gratisTipo": "util",
      "gratisTxt": "Gratis para particulares, con límites de uso semanales.",
@@ -8162,10 +8163,10 @@
       "Planificar una app paso a paso",
       "Generar pruebas automáticas"
      ],
-     "novedad": "2 oct 2026: Claude Sonnet 5.5 en Pro y superiores (gasta 1,3 veces más créditos).",
+     "novedad": "1 dic 2026: «Kiro reviewer» (en prueba) revisa tu código antes de enviarlo; solo en planes de pago, hasta 10 revisiones al día y gasta créditos. Llega también el modelo abierto Amazon Ergo (Pro y superiores; gasta 1,2 veces más créditos). 2 oct 2026: Claude Sonnet 5.5 en Pro y superiores.",
      "web": "https://kiro.dev",
      "verificado": true,
-     "actualizado": "2026-10-11",
+     "actualizado": "2026-12-06",
      "dominio": "kiro.dev",
      "gratisTipo": "limitado",
      "gratisTxt": "50 créditos al mes con algunos modelos y límites de velocidad.",
@@ -8347,7 +8348,7 @@
       "Explicar código heredado",
       "Generar pruebas automáticas"
      ],
-     "novedad": "1 oct 2026: llega Junie Lite, una IA gratis para todas las cuentas de JetBrains.",
+     "novedad": "",
      "web": "https://www.jetbrains.com/ai/",
      "verificado": true,
      "actualizado": "2026-10-31",
@@ -8383,7 +8384,7 @@
      "nombre": "Tabnine",
      "empresa": "Tabnine",
      "precio": "pago",
-     "precioTxt": "Planes de pago",
+     "precioTxt": "Agentic Platform 59 $/mes por persona (solo pago anual) · empresas: a medida",
      "nivel": 2,
      "nota": 56,
      "desc": "Autocompletado con foco en privacidad para empresas.",
@@ -8395,11 +8396,11 @@
      ],
      "novedad": "",
      "web": "https://www.tabnine.com",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "tabnine.com",
      "gratisTipo": "no",
-     "gratisTxt": "Planes de pago.",
+     "gratisTxt": "Sin plan gratis ni prueba publicada.",
      "plataformas": [
       "escritorio"
      ],
@@ -8420,9 +8421,9 @@
      ],
      "slug": "tabnine",
      "afiliado": "",
-     "precioMes": null,
-     "consumo": "fijo",
-     "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
+     "precioMes": 51,
+     "consumo": "uso",
+     "consumoTxt": "Además de la cuota, si usas los modelos de IA a través de Tabnine pagas los tokens al precio del proveedor más un 5 %. Con tu propio modelo, el uso es ilimitado."
     },
     {
      "id": "codigo-20",
@@ -8485,10 +8486,10 @@
       "Autocompletar código en VS Code",
       "Preguntar sobre tu proyecto"
      ],
-     "novedad": "Cursor ha comprado Continue (así lo indica su web).",
+     "novedad": "Cursor (ahora Grok Build) ha comprado Continue (así lo indica su web).",
      "web": "https://www.continue.dev",
      "verificado": true,
-     "actualizado": "2026-11-22",
+     "actualizado": "2026-12-06",
      "dominio": "continue.dev",
      "gratisTipo": "libre",
      "gratisTxt": "La extensión para VS Code y JetBrains es gratis y de código abierto si usas tus propias claves de IA o modelos locales.",
@@ -8940,7 +8941,7 @@
      "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
     }
    ],
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-12-06",
    "id": "codigo",
    "empieza": {
     "titulo": "¿No sabes programar? Empieza por estas",
@@ -9030,10 +9031,10 @@
       "Comparar estudios",
       "Tabla con datos de varios artículos"
      ],
-     "novedad": "30 sept 2026: un único agente de investigación junta buscar, extraer datos y chatear con artículos; llegan las «Routines». Las alertas desaparecen el 31 oct.",
+     "novedad": "30 nov 2026: el agente «recuerda cómo trabajas»: guardas preferencias y creas «skills», tareas que repites (skills solo en Pro y superiores). 30 sept 2026: un único agente de investigación junta buscar, extraer datos y chatear con artículos.",
      "web": "https://elicit.com",
      "verificado": true,
-     "actualizado": "2026-10-31",
+     "actualizado": "2026-12-06",
      "dominio": "elicit.com",
      "gratisTipo": "limitado",
      "gratisTxt": "Búsqueda en más de 138 millones de artículos, resúmenes y chat ilimitados; agente e informes limitados.",
@@ -9206,7 +9207,7 @@
      "nombre": "Scite",
      "empresa": "Scite (Research Solutions)",
      "precio": "pago",
-     "precioTxt": "Planes de pago",
+     "precioTxt": "Basic 20 $/mes (144 $/año) · Pro 50 $/mes (480 $/año) · Team 50 $/persona/mes · empresas: a medida",
      "nivel": 2,
      "nota": 54,
      "desc": "Muestra si un artículo ha sido apoyado o contradicho por otros.",
@@ -9216,13 +9217,13 @@
       "Ver qué dicen otros estudios de un artículo",
       "Buscar citas fiables para un trabajo"
      ],
-     "novedad": "",
+     "novedad": "Oct 2026: las cuentas gratis dejan de tener créditos para usar Scite desde ChatGPT o Claude; hace falta pago o prueba.",
      "web": "https://scite.ai",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "scite.ai",
-     "gratisTipo": "no",
-     "gratisTxt": "Planes de pago.",
+     "gratisTipo": "prueba",
+     "gratisTxt": "Prueba gratis de 7 días en Basic o Pro para usuarios nuevos.",
      "plataformas": [
       "web"
      ],
@@ -9243,9 +9244,9 @@
      ],
      "slug": "scite",
      "afiliado": "",
-     "precioMes": null,
+     "precioMes": 18,
      "consumo": "fijo",
-     "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
+     "consumoTxt": "Cuota fija. Basic da 250 créditos al mes para usar Scite desde ChatGPT o Claude; Pro da 2.500 y acceso a la API."
     },
     {
      "id": "estudio-07",
@@ -10237,7 +10238,7 @@
      "nombre": "Scholarcy",
      "empresa": "Scholarcy",
      "precio": "freemium",
-     "precioTxt": "Gratis limitado · planes de pago",
+     "precioTxt": "Gratis limitado · Plus 90 $/año (unos 7,5 $/mes) · también pago mensual",
      "nivel": 2,
      "nota": 54,
      "desc": "Convierte artículos en fichas resumen.",
@@ -10249,11 +10250,11 @@
      ],
      "novedad": "",
      "web": "https://www.scholarcy.com",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "scholarcy.com",
      "gratisTipo": "limitado",
-     "gratisTxt": "Pocos resúmenes gratis.",
+     "gratisTxt": "Pocos resúmenes gratis (la web da cifras distintas: 10 en total o 1 al día) y las fichas se exportan de una en una.",
      "plataformas": [
       "web"
      ],
@@ -10274,16 +10275,16 @@
      ],
      "slug": "scholarcy",
      "afiliado": "",
-     "precioMes": null,
+     "precioMes": 7,
      "consumo": "fijo",
-     "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
+     "consumoTxt": "Cuota fija mensual o anual; el plan mensual trae 1 semana de prueba gratis."
     },
     {
      "id": "estudio-29",
      "nombre": "Talkpal",
      "empresa": "Talkpal",
-     "precio": "pago",
-     "precioTxt": "Suscripción",
+     "precio": "freemium",
+     "precioTxt": "Gratis 10 min/día · Premium 7,99 $/mes · 19,99 $ cada 3 meses · 47,99 $/año (precios de App Store; cambian según el país)",
      "nivel": 1,
      "nota": 58,
      "desc": "Tutor de idiomas por chat y voz.",
@@ -10295,11 +10296,11 @@
      ],
      "novedad": "",
      "web": "https://talkpal.ai",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "talkpal.ai",
-     "gratisTipo": "prueba",
-     "gratisTxt": "Prueba corta; suscripción.",
+     "gratisTipo": "limitado",
+     "gratisTxt": "Plan Basic gratis: 10 minutos al día de chat básico y evaluación de pronunciación. Premium tiene 14 días de prueba.",
      "plataformas": [
       "web",
       "movil"
@@ -10321,9 +10322,9 @@
      ],
      "slug": "talkpal",
      "afiliado": "",
-     "precioMes": null,
+     "precioMes": 7,
      "consumo": "fijo",
-     "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
+     "consumoTxt": "Cuota fija sin límite de uso; los planes de 3 y 12 meses se pagan de una vez."
     },
     {
      "id": "estudio-30",
@@ -10373,7 +10374,7 @@
      "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
     }
    ],
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-12-06",
    "id": "estudio",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
@@ -10414,10 +10415,10 @@
       "Propuesta comercial",
       "Convertir un documento en diapositivas"
      ],
-     "novedad": "6 oct 2026: Gamma 5, con un agente que edita contigo, lienzo libre, más estilos e importación y exportación de PowerPoint y PDF. Para todos los planes.",
+     "novedad": "2 dic 2026: llegan a Gamma 5 las «diapositivas de imagen» (cada diapositiva es una imagen hecha con IA, con texto editable) y crear páginas web con el agente; el plan Plus pasa de 1.000 a 1.500 créditos al mes y los que no gastas se acumulan hasta 3.000. 6 oct 2026: Gamma 5, con un agente que edita contigo.",
      "web": "https://gamma.app",
      "verificado": true,
-     "actualizado": "2026-10-11",
+     "actualizado": "2026-12-06",
      "dominio": "gamma.app",
      "gratisTipo": "limitado",
      "gratisTxt": "400 créditos al registrarte (no se recargan), hasta 10 diapositivas por presentación.",
@@ -10461,10 +10462,10 @@
       "Buscar en tu wiki",
       "Resumir documentos largos"
      ],
-     "novedad": "",
+     "novedad": "1 dic 2026: llega Notion Notetaker (antes AI Meeting Notes): transcribe tus llamadas con cualquier app de videollamadas y hace un resumen con tareas. Según la página de precios, está en Business y Enterprise.",
      "web": "https://www.notion.com/product/ai",
      "verificado": true,
-     "actualizado": "2026-10-04",
+     "actualizado": "2026-12-06",
      "dominio": "notion.com",
      "gratisTipo": "prueba",
      "gratisTxt": "Free y Plus solo traen unas pocas respuestas de IA para probar; la IA completa va en Business.",
@@ -10843,10 +10844,10 @@
       "Avisos automáticos",
       "Pasar respuestas de un formulario a una hoja"
      ],
-     "novedad": "Hasta el 5 de enero de 2027: usar Zapier desde asistentes de IA (Zapier MCP) no gasta tareas (normalmente gasta 2 por uso).",
+     "novedad": "1 dic 2026: en beta, le pides a Claude o ChatGPT una tarea repetitiva y montan la automatización en Zapier, que sigue funcionando sola. Hasta el 31 dic, las cuentas gratis tienen una prueba de Pro. Hasta el 5 ene 2027, usar Zapier desde asistentes de IA no gasta tareas; después gastará 1 tarea por uso.",
      "web": "https://zapier.com",
      "verificado": true,
-     "actualizado": "2026-11-29",
+     "actualizado": "2026-12-06",
      "dominio": "zapier.com",
      "gratisTipo": "limitado",
      "gratisTxt": "100 tareas al mes y automatizaciones sencillas.",
@@ -10889,10 +10890,10 @@
       "Guardar adjuntos del correo en Drive",
       "Publicar en redes automáticamente"
      ],
-     "novedad": "",
+     "novedad": "30 nov 2026: desde el 10 dic, la búsqueda web de Make AI cobra créditos aparte por cada búsqueda y por el texto que envía y recibe.",
      "web": "https://www.make.com",
      "verificado": true,
-     "actualizado": "2026-10-04",
+     "actualizado": "2026-12-06",
      "dominio": "make.com",
      "gratisTipo": "util",
      "gratisTxt": "1.000 créditos al mes, sin tarjeta y sin límite de tiempo (cada acción de una automatización gasta 1).",
@@ -10935,10 +10936,10 @@
       "Automatizar facturas",
       "Resumen diario de noticias por correo"
      ],
-     "novedad": "10 nov 2026: n8n Labs presenta Nod, un agente gratis y de código abierto para Mac y Windows (versión de prueba). 13 nov: parches de seguridad; si instalas n8n tú mismo, actualízalo.",
+     "novedad": "1 dic 2026: n8n 3 ya es la versión estable por defecto. Ojo si lo instalas tú: ahora solo funciona con Docker, se quitan nodos antiguos y no se puede volver atrás sin copia de seguridad. El soporte de la versión 1 termina el 31 ene 2027. 10 nov 2026: n8n Labs presenta Nod, un agente gratis para Mac y Windows (prueba).",
      "web": "https://n8n.io",
      "verificado": true,
-     "actualizado": "2026-11-14",
+     "actualizado": "2026-12-06",
      "dominio": "n8n.io",
      "gratisTipo": "libre",
      "gratisTxt": "Gratis si lo instalas tú; la nube es de pago.",
@@ -11207,7 +11208,7 @@
      "nombre": "Motion",
      "empresa": "Motion",
      "precio": "pago",
-     "precioTxt": "Suscripción",
+     "precioTxt": "Pro AI 19 $/persona/mes · Business AI 29 $/persona/mes (hasta un 33 % menos con pago anual) · empresas: a medida",
      "nivel": 1,
      "nota": 58,
      "desc": "Planifica tu calendario y tareas automáticamente.",
@@ -11219,11 +11220,11 @@
      ],
      "novedad": "",
      "web": "https://www.usemotion.com",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "usemotion.com",
      "gratisTipo": "prueba",
-     "gratisTxt": "Prueba de 7 días; suscripción.",
+     "gratisTxt": "Prueba gratis que puedes cancelar cuando quieras; la web no dice cuántos días.",
      "plataformas": [
       "web",
       "movil",
@@ -11246,9 +11247,9 @@
      ],
      "slug": "motion",
      "afiliado": "",
-     "precioMes": 19,
-     "consumo": "fijo",
-     "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
+     "precioMes": 17,
+     "consumo": "creditos",
+     "consumoTxt": "Cuota por persona con créditos de IA: Pro AI trae 7.500 al mes y Business AI 15.000; si se acaban, se compran más."
     },
     {
      "id": "trabajo-19",
@@ -11675,7 +11676,7 @@
      "nombre": "Wordtune",
      "empresa": "AI21 Labs",
      "precio": "freemium",
-     "precioTxt": "Gratis limitado · planes de pago",
+     "precioTxt": "Gratis · Advanced 6,99 $/mes (4,89 $/mes con pago anual) · Unlimited 9,99 $/mes (6,99 $/mes con pago anual)",
      "nivel": 1,
      "nota": 56,
      "desc": "Propone formas alternativas de decir una frase.",
@@ -11687,14 +11688,14 @@
      ],
      "novedad": "",
      "web": "https://www.wordtune.com",
-     "verificado": false,
-     "actualizado": "2026-10-31",
+     "verificado": true,
+     "actualizado": "2026-12-06",
      "dominio": "wordtune.com",
      "gratisTipo": "limitado",
-     "gratisTxt": "Pocas reescrituras al día.",
+     "gratisTxt": "10 reescrituras o sugerencias al día y 3 resúmenes al mes; ortografía y gramática ilimitadas.",
      "plataformas": [
       "web",
-      "escritorio"
+      "movil"
      ],
      "mejorEn": "ordenador",
      "notas": {
@@ -11713,9 +11714,9 @@
      ],
      "slug": "wordtune",
      "afiliado": "",
-     "precioMes": null,
+     "precioMes": 6,
      "consumo": "fijo",
-     "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
+     "consumoTxt": "Cuota fija. Advanced da 30 reescrituras al día y 15 resúmenes al mes; Unlimited no tiene límites."
     },
     {
      "id": "trabajo-29",
@@ -11780,10 +11781,10 @@
       "Análisis en Excel",
       "Resumir un hilo largo de Outlook"
      ],
-     "novedad": "24 nov 2026: Copilot en Excel aprende tareas de contabilidad (programa Frontier) y funciona en libros de solo lectura; en iPhone se puede elegir modelo. 17 nov 2026 (Ignite): Word, Excel y PowerPoint se abren y editan dentro de la app de Copilot, junto al chat. 2 nov 2026: Copilot Chat gratis (sin licencia) pasa a tener límites de uso justo en empresas de hasta 2.000 puestos; el pago por uso para nuevas licencias Business se retrasa a 2027. Sept 2026: las funciones avanzadas pasan a pagarse por uso con créditos de octubre a diciembre de 2026.",
+     "novedad": "1 dic 2026: desde Copilot Chat se puede crear y cambiar contenido en servicios de otras empresas (siempre pide confirmación), Copilot en Teams estrena diseño y el chat con el agente de Planner llega a los planes básicos. 24 nov 2026: Copilot en Excel aprende tareas de contabilidad (Frontier). 17 nov 2026 (Ignite): Word, Excel y PowerPoint se abren dentro de la app de Copilot.",
      "web": "https://www.microsoft.com/microsoft-365/copilot",
      "verificado": true,
-     "actualizado": "2026-11-29",
+     "actualizado": "2026-12-06",
      "dominio": "microsoft.com",
      "gratisTipo": "no",
      "gratisTxt": "Complemento de pago para empresas.",
@@ -11814,7 +11815,7 @@
      "consumoTxt": "La licencia cubre el uso diario, pero desde octubre de 2026 las funciones avanzadas (agentes como Cowork) se cobran aparte con créditos según el uso."
     }
    ],
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-12-06",
    "id": "trabajo",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",

@@ -27,6 +27,12 @@
     "precioTxt": "Gratis · Pro 20 $/mes (17 $/mes en pago anual: 200 $/año) · Max desde 100 $/mes (5x y 20x)",
     "gratisTipo": "util",
     "gratisTxt": "Uso diario con límite de mensajes que se renueva cada pocas horas."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Gratis · Pro 20 $/mes (17 $/mes en pago anual: 200 $/año) · Max 100 $/mes · Ultra 200 $/mes",
+    "gratisTipo": "util",
+    "gratisTxt": "Uso diario con límite de mensajes que se renueva cada pocas horas."
    }
   ],
   "chat-03": [
@@ -425,6 +431,12 @@
    {
     "fecha": "2026-09-30",
     "precioTxt": "~0,05 $ por imagen (API)",
+    "gratisTipo": "prueba",
+    "gratisTxt": "Créditos iniciales en su web; luego se paga por imagen."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Solo API, por imagen: FLUX 3.1 Fast 0,015 $ y Quality 0,030 $ (1 MP; en 4K 0,11 y 0,28 $) · FLUX.2 [pro] 0,03 $ el primer megapíxel",
     "gratisTipo": "prueba",
     "gratisTxt": "Créditos iniciales en su web; luego se paga por imagen."
    }
@@ -1249,6 +1261,12 @@
     "precioTxt": "Gratis · modelo abierto",
     "gratisTipo": "libre",
     "gratisTxt": "Gratis como modelo abierto."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Gratis · modelo abierto",
+    "gratisTipo": "libre",
+    "gratisTxt": "Código abierto en GitHub: hay que instalarlo; la web de Meta solo tiene muestras."
    }
   ],
   "musica-14": [
@@ -1257,6 +1275,12 @@
     "precioTxt": "Gratis · planes de pago",
     "gratisTipo": "util",
     "gratisTxt": "Gratis con límites."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Gratis · Creator 14,99 $/mes (164,89 $/año) · Pro 39 $/mes (439,89 $/año)",
+    "gratisTipo": "util",
+    "gratisTxt": "Editor básico y hasta 25 canciones guardadas."
    }
   ],
   "musica-15": [
@@ -1273,6 +1297,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Pocas pistas gratis."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Ya no está disponible",
+    "gratisTipo": "no",
+    "gratisTxt": "Ya no se puede usar: Soundful Studio ha dejado de estar disponible para el público."
    }
   ],
   "musica-17": [
@@ -1393,6 +1423,12 @@
     "precioTxt": "Gratis · modelo abierto",
     "gratisTipo": "libre",
     "gratisTxt": "Gratis como modelo abierto."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Gratis · modelo abierto",
+    "gratisTipo": "libre",
+    "gratisTxt": "Todo gratis: modelo, librería de Python y app y plugin para Mac con chip Apple."
    }
   ],
   "musica-26": [
@@ -1401,6 +1437,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Pocos usos gratis."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Gratis limitado · Starter 9,99 $/mes · Professional 24,99 $/mes · Studio 69,99 $/mes (pago anual: 8, 20 y 56 $/mes)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "3 conversiones de voz al día y pocas canciones al día, sin uso comercial."
    }
   ],
   "musica-27": [
@@ -1417,6 +1459,12 @@
     "precioTxt": "Gratis limitado · licencia",
     "gratisTipo": "limitado",
     "gratisTxt": "Uso gratis limitado."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Ya no está disponible",
+    "gratisTipo": "no",
+    "gratisTxt": "Ya no se puede usar: la app cerró y su web redirige a Apple."
    }
   ],
   "musica-29": [
@@ -1731,6 +1779,12 @@
     "precioTxt": "Pago por uso · capa gratis",
     "gratisTipo": "util",
     "gratisTxt": "Capa gratis durante 12 meses."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Pago por uso: 4 $ por millón de caracteres (voces estándar) · 16 $ (neurales) · 30 $ (generativas) · 100 $ (formato largo)",
+    "gratisTipo": "util",
+    "gratisTxt": "Cada mes: 5 millones de caracteres con voces estándar, 1 millón con neurales, 500.000 de formato largo y 100.000 de generativas (las tres últimas, solo los primeros 12 meses)."
    }
   ],
   "voz-27": [
@@ -1801,6 +1855,12 @@
    {
     "fecha": "2026-10-29",
     "precioTxt": "Gratis · Plus 8 $/mes (solo modelos Grok) · Premium 30 $/mes · Super 100 $/mes · Ultra 200 $/mes (planes de la X Subscription)",
+    "gratisTipo": "util",
+    "gratisTxt": "Un cupo inicial para los agentes de programación, con límites."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Gratis · Plus 8 $/mes (solo modelos Grok) · Premium 30 $/mes · Super 100 $/mes · Ultra 200 $/mes (anual: 80, 300, 1.000 y 2.000 $/año) · Teams 30, 100 o 200 $ por puesto/mes",
     "gratisTipo": "util",
     "gratisTxt": "Un cupo inicial para los agentes de programación, con límites."
    }
@@ -2011,6 +2071,12 @@
     "precioTxt": "Planes de pago",
     "gratisTipo": "no",
     "gratisTxt": "Planes de pago."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Agentic Platform 59 $/mes por persona (solo pago anual) · empresas: a medida",
+    "gratisTipo": "no",
+    "gratisTxt": "Sin plan gratis ni prueba publicada."
    }
   ],
   "codigo-20": [
@@ -2231,6 +2297,12 @@
     "precioTxt": "Planes de pago",
     "gratisTipo": "no",
     "gratisTxt": "Planes de pago."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Basic 20 $/mes (144 $/año) · Pro 50 $/mes (480 $/año) · Team 50 $/persona/mes · empresas: a medida",
+    "gratisTipo": "prueba",
+    "gratisTxt": "Prueba gratis de 7 días en Basic o Pro para usuarios nuevos."
    }
   ],
   "estudio-07": [
@@ -2545,6 +2617,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Pocos resúmenes gratis."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Gratis limitado · Plus 90 $/año (unos 7,5 $/mes) · también pago mensual",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Pocos resúmenes gratis (la web da cifras distintas: 10 en total o 1 al día) y las fichas se exportan de una en una."
    }
   ],
   "estudio-29": [
@@ -2553,6 +2631,12 @@
     "precioTxt": "Suscripción",
     "gratisTipo": "prueba",
     "gratisTxt": "Prueba corta; suscripción."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Gratis 10 min/día · Premium 7,99 $/mes · 19,99 $ cada 3 meses · 47,99 $/año (precios de App Store; cambian según el país)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Plan Basic gratis: 10 minutos al día de chat básico y evaluación de pronunciación. Premium tiene 14 días de prueba."
    }
   ],
   "estudio-30": [
@@ -2813,6 +2897,12 @@
     "precioTxt": "Suscripción",
     "gratisTipo": "prueba",
     "gratisTxt": "Prueba de 7 días; suscripción."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Pro AI 19 $/persona/mes · Business AI 29 $/persona/mes (hasta un 33 % menos con pago anual) · empresas: a medida",
+    "gratisTipo": "prueba",
+    "gratisTxt": "Prueba gratis que puedes cancelar cuando quieras; la web no dice cuántos días."
    }
   ],
   "trabajo-19": [
@@ -2941,6 +3031,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Pocas reescrituras al día."
+   },
+   {
+    "fecha": "2026-12-06",
+    "precioTxt": "Gratis · Advanced 6,99 $/mes (4,89 $/mes con pago anual) · Unlimited 9,99 $/mes (6,99 $/mes con pago anual)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "10 reescrituras o sugerencias al día y 3 resúmenes al mes; ortografía y gramática ilimitadas."
    }
   ],
   "trabajo-29": [
