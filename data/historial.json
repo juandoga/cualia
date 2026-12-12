@@ -297,6 +297,12 @@
     "precioTxt": "Gratis · c.ai+ de pago",
     "gratisTipo": "util",
     "gratisTxt": "Uso gratis con anuncios y esperas."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis · c.ai+ 94,99 $/año",
+    "gratisTipo": "util",
+    "gratisTxt": "Mensajes ilimitados, con anuncios, esperas en horas punta y memoria básica."
    }
   ],
   "chat-24": [
@@ -477,6 +483,12 @@
     "precioTxt": "Gratis · créditos de pago",
     "gratisTipo": "util",
     "gratisTxt": "Créditos gratis diarios."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis · Basic 12 $/mes (10 $ en pago anual) · Pro de 20 a 160 $/mes · Teams de 22 a 176 $/mes",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Pocos créditos gratis, imágenes públicas, 3 subidas al día y sin derechos comerciales (los da el plan de pago)."
    }
   ],
   "imagen-09": [
@@ -485,6 +497,12 @@
     "precioTxt": "Gratis · Pro desde 30 $/mes",
     "gratisTipo": "util",
     "gratisTxt": "Créditos gratis diarios."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis · Essential 12 $/mes · Premium 30 $/mes · Ultimate 60 $/mes (hasta un 20 % menos con pago anual)",
+    "gratisTipo": "util",
+    "gratisTxt": "150 tokens al día; las imágenes son públicas y se permite uso comercial."
    }
   ],
   "imagen-10": [
@@ -893,6 +911,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "util",
     "gratisTxt": "Créditos gratis diarios."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis · Standard 10 $/mes (8 $ en pago anual) · Pro 30 $/mes · Premium 60 $/mes · Ultra 249 $/mes",
+    "gratisTipo": "limitado",
+    "gratisTxt": "60 créditos al empezar y 30 al día, con vídeos de hasta 540p."
    }
   ],
   "video-13": [
@@ -933,6 +957,12 @@
    {
     "fecha": "2026-10-03",
     "precioTxt": "Gratis limitado · Hobbyist desde 16 $/mes",
+    "gratisTipo": "limitado",
+    "gratisTxt": "1 hora de vídeo al mes, 100 créditos de IA (una sola vez), 720p y marca de agua."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis limitado · Hobbyist desde 16 $/mes · Creator desde 24 $/mes · Business desde 50 $/mes por persona",
     "gratisTipo": "limitado",
     "gratisTxt": "1 hora de vídeo al mes, 100 créditos de IA (una sola vez), 720p y marca de agua."
    }
@@ -1075,6 +1105,12 @@
     "precioTxt": "Prueba gratis · planes de pago",
     "gratisTipo": "prueba",
     "gratisTxt": "Prueba corta con marca de agua."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Prueba gratis 14 días · Lite, Pro y Advanced (mensual o anual con descuento) · Enterprise a medida",
+    "gratisTipo": "prueba",
+    "gratisTxt": "Prueba de 14 días con marca de agua a pantalla completa."
    }
   ],
   "video-26": [
@@ -1177,6 +1213,12 @@
     "precioTxt": "Gratis · Starter desde 6 $/mes",
     "gratisTipo": "util",
     "gratisTxt": "Plan gratis con límites."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis · Starter 8 $/mes (6 $ en pago anual) · Plus 24 $/mes (18 $ anual) · Member 64 $/mes (48 $ anual) · incluido con Google AI Plus, Pro y Ultra",
+    "gratisTipo": "util",
+    "gratisTxt": "Créditos gratis cada día para crear canciones."
    }
   ],
   "musica-05": [
@@ -1209,6 +1251,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Pocas pistas gratis al mes."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis limitado · planes de pago",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Se puede probar gratis con pocas generaciones; para descargar hay que pagar por pista o suscribirse."
    }
   ],
   "musica-09": [
@@ -1289,6 +1337,12 @@
     "precioTxt": "Gratis limitado · planes de pago",
     "gratisTipo": "limitado",
     "gratisTxt": "Pocas pistas gratis."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis limitado · Personal y Pro (mensual o anual, más barato al año)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Uso diario gratis con pistas de hasta 30 segundos y sin uso comercial."
    }
   ],
   "musica-16": [
@@ -1315,6 +1369,12 @@
    {
     "fecha": "2026-10-03",
     "precioTxt": "Gratis · Premium de pago",
+    "gratisTipo": "util",
+    "gratisTxt": "5 canciones al mes: separa voz, batería, bajo y resto."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis · Premium y Pro (mensual o anual; el precio se ve al iniciar sesión)",
     "gratisTipo": "util",
     "gratisTxt": "5 canciones al mes: separa voz, batería, bajo y resto."
    }
@@ -1487,6 +1547,12 @@
     "precioTxt": "Planes de pago",
     "gratisTipo": "no",
     "gratisTxt": "Planes de pago."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis para empezar · planes mensuales o anuales y pago por proyecto (precios en su web)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Se puede empezar gratis; quien tenía la cuenta gratis antigua recibe 200 créditos (cada minuto de una pista separada gasta 10)."
    }
   ],
   "voz-01": [
@@ -1551,6 +1617,12 @@
     "precioTxt": "Gratis · Premium de pago",
     "gratisTipo": "util",
     "gratisTxt": "Lectura gratis con voces básicas; las naturales son Premium."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis · Premium 29 $/mes o 139 $/año (unos 11,6 $/mes)",
+    "gratisTipo": "util",
+    "gratisTxt": "10 voces básicas, velocidad hasta 1,5x y 5 archivos subidos."
    }
   ],
   "voz-09": [
@@ -1573,6 +1645,12 @@
     "precioTxt": "Planes de pago",
     "gratisTipo": "prueba",
     "gratisTxt": "Prueba; uso real de pago."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Solo por presupuesto (hay que hablar con ventas)",
+    "gratisTipo": "no",
+    "gratisTxt": "No tiene plan gratis ni prueba libre: se pide una demostración."
    }
   ],
   "voz-11": [
@@ -1727,6 +1805,12 @@
    {
     "fecha": "2026-10-04",
     "precioTxt": "Gratis (2.000 palabras/semana) · Pro 15 $/mes (12 $ en pago anual)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "2.000 palabras a la semana, sin tarjeta; gratis sin límite para estudiantes."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis · Pro 15 $/mes (12 $ en pago anual) · Growth desde 23 $/mes (18 $ en pago anual) · Enterprise a medida",
     "gratisTipo": "limitado",
     "gratisTxt": "2.000 palabras a la semana, sin tarjeta; gratis sin límite para estudiantes."
    }
@@ -2325,6 +2409,12 @@
     "precioTxt": "Gratis limitado",
     "gratisTipo": "limitado",
     "gratisTxt": "Pocos gráficos gratis al mes."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis (5 gráficos al mes) · Academic y Business con gráficos ilimitados",
+    "gratisTipo": "limitado",
+    "gratisTxt": "5 gráficos al mes gratis."
    }
   ],
   "estudio-09": [
@@ -2645,6 +2735,12 @@
     "precioTxt": "Gratis · Plus de pago",
     "gratisTipo": "util",
     "gratisTxt": "Uso gratis con anuncios y límites."
+   },
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis · planes de pago mensuales o anuales (el precio cambia según dónde lo compres)",
+    "gratisTipo": "util",
+    "gratisTxt": "Plan Brainly Basic gratis para siempre, con límites; prueba de 7 días de los planes de pago."
    }
   ],
   "trabajo-01": [
@@ -3083,6 +3179,22 @@
     "precioTxt": "Gratis en tu ordenador · Upscayl Cloud: Pro 24,99 $ (300 créditos al mes) · Business y a medida",
     "gratisTipo": "libre",
     "gratisTxt": "La app de escritorio es gratis y sin límites; necesita una tarjeta gráfica compatible (Vulkan)."
+   }
+  ],
+  "musica-31": [
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Gratis con créditos diarios · Basic, Plus, Pro y Ultra (mensual o anual; precios en dólares no confirmados)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Créditos gratis al empezar y al entrar cada día (hasta 100 al día); las canciones gratis no se pueden usar con fines comerciales."
+   }
+  ],
+  "musica-32": [
+   {
+    "fecha": "2026-12-13",
+    "precioTxt": "Creator desde 7 $/mes o 99 $ pago único · Producer desde 10 $/mes o 149 $ pago único · Aria (la IA) +14,99 $/mes",
+    "gratisTipo": "prueba",
+    "gratisTxt": "Se puede probar Hookpad gratis; no está claro qué incluye la prueba ni si Aria entra."
    }
   ]
  }
