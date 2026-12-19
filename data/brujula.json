@@ -1,13 +1,63 @@
 {
  "meta": {
-  "ultimaRevision": "2026-12-13",
-  "proximaRevision": "2026-12-20",
+  "ultimaRevision": "2026-12-20",
+  "proximaRevision": "2026-12-27",
   "frecuencia": "semanal",
   "totalFichas": 240,
   "nombre": "Cualia",
   "formulaNota": "calidad×4 + versatilidad×2 + facilidad×2 + precio×2"
  },
  "novedades": [
+  {
+   "fecha": "2026-12-20",
+   "ia": "Cualia",
+   "texto": "Revisión: 6 fichas verificadas con fuentes oficiales (Opus Clip, Genspark, Manus, Perplexity, AudioShake y Veo 3.1); Replit compra Cline y ClinePass se apaga el 15 de enero; y novedades de ChatGPT, Claude, Claude Code, Gemini, Gemini Notebook, Google Flow Music, Veo 3.1, Kling y ElevenLabs."
+  },
+  {
+   "fecha": "2026-12-18",
+   "ia": "Voz de ChatGPT",
+   "texto": "La voz de ChatGPT ya ve: con GPT-Live-1.2 puedes enseñarle algo con la cámara o compartir la pantalla mientras hablas (planes de pago)."
+  },
+  {
+   "fecha": "2026-12-17",
+   "ia": "Claude",
+   "texto": "El modo voz de Claude pasa a 50 idiomas y el dictado a 60; nuevo «Quick write» para dictar en cualquier app del ordenador."
+  },
+  {
+   "fecha": "2026-12-16",
+   "ia": "Cline",
+   "texto": "Replit compra Cline: la extensión sigue gratis, pero ClinePass y los créditos de Cline dejan de funcionar el 15 de enero de 2027."
+  },
+  {
+   "fecha": "2026-12-16",
+   "ia": "Gemini Notebook",
+   "texto": "Llegan en beta los resúmenes de audio inmersivos, con música, efectos y varias voces."
+  },
+  {
+   "fecha": "2026-12-16",
+   "ia": "ElevenLabs",
+   "texto": "Voice Design v4: crea voces describiéndolas con palabras, con acentos regionales más precisos."
+  },
+  {
+   "fecha": "2026-12-15",
+   "ia": "Google Flow Music",
+   "texto": "Flow Music estrena Lyria 4: tararea una melodía, cambia un instrumento o traduce la canción manteniendo la melodía."
+  },
+  {
+   "fecha": "2026-12-15",
+   "ia": "Veo 3.1",
+   "texto": "Google Flow prueba un agente que monta vídeos de varias tomas de hasta 60 segundos (solo Google AI Ultra)."
+  },
+  {
+   "fecha": "2026-12-14",
+   "ia": "Kling 4.0",
+   "texto": "Kling 4.5 en versión previa para suscriptores: vídeos de hasta 45 segundos y modo borrador más barato."
+  },
+  {
+   "fecha": "2026-12-14",
+   "ia": "Gemini",
+   "texto": "Nuevo agente gratuito de Gemini que hace recados por ti (de momento fuera de Europa)."
+  },
   {
    "fecha": "2026-12-13",
    "ia": "Cualia",
@@ -257,56 +307,6 @@
    "fecha": "2026-11-23",
    "ia": "Zapier",
    "texto": "Hasta el 5 de enero, usar Zapier desde asistentes de IA no gasta tareas."
-  },
-  {
-   "fecha": "2026-11-22",
-   "ia": "Cualia",
-   "texto": "Revisión: 15 fichas verificadas con fuentes oficiales, precios y planes completados en 10 fichas (Gauth, QuillBot, iZotope Ozone, Jasper, ClickUp Brain, Stable Audio, LOVO, Kits.ai, Paperpal y Praktika) y novedades de ChatGPT, Codex, GitHub Copilot, Antigravity, Ideogram, HeyGen, Suno, ElevenLabs, Gemini Notebook y Superhuman Mail."
-  },
-  {
-   "fecha": "2026-11-22",
-   "ia": "Stable Audio",
-   "texto": "Actualizamos la ficha: Stable Audio 3.0 funciona con créditos; planes desde 12 $/mes."
-  },
-  {
-   "fecha": "2026-11-22",
-   "ia": "ClickUp Brain",
-   "texto": "Actualizamos la ficha: la IA va incluida en los planes de pago desde 9 $/mes por persona (pago anual); el plan gratis no la trae."
-  },
-  {
-   "fecha": "2026-11-19",
-   "ia": "Ideogram",
-   "texto": "Ideogram 4.6: imágenes directamente en 4K y personajes más coherentes."
-  },
-  {
-   "fecha": "2026-11-19",
-   "ia": "Superhuman Mail",
-   "texto": "El asistente Go ordena tu correo y prepara borradores; en beta también para Gmail y Outlook."
-  },
-  {
-   "fecha": "2026-11-19",
-   "ia": "Wispr Flow",
-   "texto": "Llega al iPhone un tomador de notas gratis para conversaciones en persona."
-  },
-  {
-   "fecha": "2026-11-18",
-   "ia": "Antigravity",
-   "texto": "Llega Gemini 4 Neon para suscriptores de Google AI Pro y Ultra."
-  },
-  {
-   "fecha": "2026-11-17",
-   "ia": "ChatGPT",
-   "texto": "Nuevos modelos GPT-6.2 Astra y GPT-6.2 Sol, en vista previa para Plus, Pro y empresas."
-  },
-  {
-   "fecha": "2026-11-17",
-   "ia": "GitHub Copilot",
-   "texto": "Llegan GPT-6.2 Astra, GPT-6.2 Sol y Gemini 4 Neon, y en prueba Copilot ya puede usar el navegador."
-  },
-  {
-   "fecha": "2026-11-17",
-   "ia": "Suno",
-   "texto": "Suno Visuals: portadas y vídeos cortos para tus canciones, con créditos aparte."
   }
  ],
  "cats": [
@@ -331,10 +331,10 @@
       "Resumir un PDF",
       "Planificar un viaje"
      ],
-     "novedad": "2 dic 2026: los «dots» (agentes que trabajan en segundo plano) llegan también a Plus en todo el mundo, incluida la UE; lo que hacen gasta del uso de tu plan. 26-27 nov 2026 (según la prensa): los límites de GPT-6.2 se agotan antes tras corregir un error de cobro. 17 nov 2026: llegan GPT-6.2 Astra (el más potente) y GPT-6.2 Sol (más rápido) para Plus, Pro y empresas. 4 nov 2026: Images 2.6, imágenes más rápidas y GIF animados.",
+     "novedad": "18 dic 2026: nueva voz GPT-Live-1.2: en el móvil puedes enseñarle lo que ves con la cámara o compartir la pantalla mientras hablas (Plus, Pro y empresas); en Free y Go llega la versión «Quip», también mejorada. 2 dic: los «dots» (agentes que trabajan en segundo plano) llegan a más planes.",
      "web": "https://chatgpt.com",
      "verificado": true,
-     "actualizado": "2026-12-06",
+     "actualizado": "2026-12-20",
      "dominio": "chatgpt.com",
      "gratisTipo": "util",
      "gratisTxt": "Chat ilimitado con el modelo básico; límites diarios en el modelo avanzado, imágenes y archivos.",
@@ -402,10 +402,10 @@
       "Analizar un contrato",
       "Crear una pequeña web"
      ],
-     "novedad": "10 dic 2026: Claude Duet, un agente que revisa tu correo y tu calendario y se pone con tareas por su cuenta, sale de pruebas en Pro, Max, Ultra y Team. De momento no está disponible en la UE, Reino Unido ni Suiza.",
+     "novedad": "17 dic 2026: el dictado pasa de 23 a 60 idiomas en todos los planes y el modo voz de 15 a 50 (español en beta). Nuevo «Quick write» en la app de escritorio (también gratis): dictas en cualquier app y Claude redacta o corrige el texto. Traducción en directo de conversaciones en el móvil (Pro, Max y Ultra). 10 dic: sale de pruebas Claude Duet (aún no en la UE).",
      "web": "https://claude.ai",
      "verificado": true,
-     "actualizado": "2026-12-13",
+     "actualizado": "2026-12-20",
      "dominio": "claude.ai",
      "gratisTipo": "util",
      "gratisTxt": "Uso diario con límite de mensajes que se renueva cada pocas horas.",
@@ -469,10 +469,10 @@
       "Preguntar sobre una foto",
       "Organizar el calendario"
      ],
-     "novedad": "2 dic 2026: Gemini 4 Live, una voz mucho más rápida en Gemini Live (empieza a hablar en menos de medio segundo) y con más de 2.000 voces; además, Gemini 4 Live Translate traduce conversaciones en Google Translate (Android e iOS) en más de 70 idiomas. 17 nov: en cuentas personales los Gems pasan a ser «skills» (los Gems se borran el 17 dic). 10 nov 2026: Gemini 4 Carbon llega a la app para suscriptores Ultra.",
+     "novedad": "14 dic 2026: nuevo «agente» de Gemini, gratis: te prepara un resumen cada mañana, te avisa de cosas pendientes y hace recados por ti (comparar precios, borradores de correo). De momento solo en EE. UU., Canadá, Australia y Corea del Sur; llegará a más países a principios de 2027. Gemini Live también hace tareas mientras hablas (aún no en la UE).",
      "web": "https://gemini.google.com",
      "verificado": true,
-     "actualizado": "2026-12-06",
+     "actualizado": "2026-12-20",
      "dominio": "gemini.google.com",
      "gratisTipo": "util",
      "gratisTxt": "Desde el 9 de octubre de 2026, lo gratis solo usa el modelo ligero Flash-Lite; Flash y Pro pasan a planes de pago.",
@@ -575,7 +575,7 @@
      "nombre": "Perplexity",
      "empresa": "Perplexity",
      "precio": "freemium",
-     "precioTxt": "Gratis · Pro 20 $/mes",
+     "precioTxt": "Gratis · Pro 20 $/mes · Max (uso avanzado) · Education Pro 10 $/mes para estudiantes verificados · Enterprise Pro desde 40 $/mes por persona",
      "nivel": 1,
      "nota": 86,
      "desc": "Buscador que responde en lenguaje natural y cita sus fuentes.",
@@ -588,10 +588,10 @@
      "novedad": "",
      "web": "https://www.perplexity.ai",
      "verificado": true,
-     "actualizado": "2026-10-29",
+     "actualizado": "2026-12-20",
      "dominio": "perplexity.ai",
      "gratisTipo": "util",
-     "gratisTxt": "Búsquedas ilimitadas; pocas búsquedas «Pro» al día.",
+     "gratisTxt": "Búsquedas normales ilimitadas; 3 búsquedas «Pro» al día y 1 investigación a fondo al mes.",
      "plataformas": [
       "web",
       "movil",
@@ -1802,7 +1802,7 @@
      "consumoTxt": "Pagas una cuota al año o una licencia única; si conectas modelos online con tu propia clave, ese servicio te cobra aparte."
     }
    ],
-   "actualizado": "2026-12-13",
+   "actualizado": "2026-12-20",
    "id": "chat",
    "empieza": {
     "titulo": "¿Es tu primera vez? Empieza por una de estas",
@@ -3277,10 +3277,10 @@
       "Anuncio realista",
       "Escena con sonido ambiente"
      ],
-     "novedad": "",
+     "novedad": "15 dic 2026: Google Flow prueba un agente que planifica y monta vídeos de varias tomas de hasta 60 segundos, con voz en off y música, desde un solo chat. De momento solo en acceso anticipado para Google AI Ultra (en ordenador); para todos, a principios de 2027.",
      "web": "https://labs.google/flow",
      "verificado": true,
-     "actualizado": "2026-09-29",
+     "actualizado": "2026-12-20",
      "dominio": "deepmind.google",
      "gratisTipo": "no",
      "gratisTxt": "Requiere Google AI Pro o Ultra (algunos vídeos al mes).",
@@ -3324,10 +3324,10 @@
       "Vídeo vertical para TikTok",
       "Escena corta para un cortometraje"
      ],
-     "novedad": "15 oct 2026: Kling 4.0 ya disponible: vídeos de hasta 30 segundos de una sola vez y color HDR de 10 bits. Anuncian 4K y alargar vídeos hasta 2 minutos para más adelante.",
+     "novedad": "14 dic 2026: llega Kling 4.5 en versión previa, solo para suscriptores: vídeos de hasta 45 segundos de una vez, un «modo borrador» en 480p más barato para probar ideas antes de sacar el vídeo final en 1080p, y diálogos en 18 idiomas más.",
      "web": "https://klingai.com",
      "verificado": true,
-     "actualizado": "2026-11-07",
+     "actualizado": "2026-12-20",
      "dominio": "klingai.com",
      "gratisTipo": "util",
      "gratisTxt": "Créditos gratis cada día (con marca de agua y cola de espera).",
@@ -3974,7 +3974,7 @@
      "nombre": "Opus Clip",
      "empresa": "Opus",
      "precio": "freemium",
-     "precioTxt": "Gratis limitado · Starter 15 $/mes",
+     "precioTxt": "Gratis limitado · Starter 15 $/mes (solo pago mensual) · Pro 29 $/mes (14,50 $/mes en pago anual: 174 $/año) · Business a medida",
      "nivel": 1,
      "nota": 68,
      "desc": "Corta un vídeo largo en clips cortos virales automáticamente.",
@@ -3987,10 +3987,10 @@
      "novedad": "",
      "web": "https://www.opus.pro",
      "verificado": true,
-     "actualizado": "2026-10-03",
+     "actualizado": "2026-12-20",
      "dominio": "opus.pro",
      "gratisTipo": "limitado",
-     "gratisTxt": "60 créditos al mes (1 crédito = 1 minuto de vídeo), con marca de agua y clips que caducan a los 3 días.",
+     "gratisTxt": "60 créditos al mes (1 crédito = 1 minuto de vídeo), hasta 1080p, con marca de agua; los clips solo se pueden exportar durante 3 días.",
      "plataformas": [
       "web",
       "movil"
@@ -4014,7 +4014,7 @@
      "afiliado": "",
      "precioMes": 15,
      "consumo": "creditos",
-     "consumoTxt": "Starter da 150 créditos al mes (unos 150 minutos de vídeo original). Si subes muchos vídeos largos se acaban rápido."
+     "consumoTxt": "Starter da 150 créditos al mes (unos 150 minutos de vídeo original). Si subes muchos vídeos largos se acaban rápido; en Pro puedes comprar créditos extra."
     },
     {
      "id": "video-17",
@@ -4673,7 +4673,7 @@
      "consumoTxt": "Cada plan trae minutos al mes (Creator 25). Doblar gasta 1 minuto por minuto de vídeo y por idioma, y sincronizar labios 3 más; los minutos extra cuestan 3 $ (solo en planes altos)."
     }
    ],
-   "actualizado": "2026-12-13",
+   "actualizado": "2026-12-20",
    "id": "video",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
@@ -4855,10 +4855,10 @@
       "Instrumentales",
       "Sintonía para un podcast"
      ],
-     "novedad": "",
+     "novedad": "15 dic 2026: Flow Music estrena el modelo Lyria 4: puedes tararear una melodía o subir tu voz como referencia, cambiar solo un instrumento o un trozo de la letra, traducir la canción a otro idioma manteniendo la melodía y crear temas de hasta 5 minutos.",
      "web": "https://labs.google/flow",
      "verificado": true,
-     "actualizado": "2026-12-13",
+     "actualizado": "2026-12-20",
      "dominio": "labs.google",
      "gratisTipo": "util",
      "gratisTxt": "Créditos gratis cada día para crear canciones.",
@@ -6059,7 +6059,7 @@
      "nombre": "AudioShake",
      "empresa": "AudioShake",
      "precio": "freemium",
-     "precioTxt": "Gratis para empezar · planes mensuales o anuales y pago por proyecto (precios en su web)",
+     "precioTxt": "Gratis para empezar · planes para creadores habituales y para uso intensivo (mensual o anual; la web no muestra el precio sin entrar) · pago por proyecto · Enterprise a medida",
      "nivel": 2,
      "nota": 58,
      "desc": "Separación de pistas profesional usada por discográficas.",
@@ -6071,8 +6071,8 @@
      ],
      "novedad": "15 dic 2026: AudioShake Indie, su app para particulares, cierra y pasa a AudioShake Studio, que sí tiene opción gratis.",
      "web": "https://www.audioshake.ai",
-     "verificado": false,
-     "actualizado": "2026-12-13",
+     "verificado": true,
+     "actualizado": "2026-12-20",
      "dominio": "audioshake.ai",
      "gratisTipo": "limitado",
      "gratisTxt": "Se puede empezar gratis; quien tenía la cuenta gratis antigua recibe 200 créditos (cada minuto de una pista separada gasta 10).",
@@ -6101,7 +6101,7 @@
      "consumoTxt": "Funciona con créditos: separar una pista gasta 10 créditos por minuto de audio. Si se acaban, hay que subir de plan o pagar por proyecto."
     }
    ],
-   "actualizado": "2026-12-13",
+   "actualizado": "2026-12-20",
    "id": "musica",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
@@ -6142,10 +6142,10 @@
       "Audiolibro",
       "Doblar al inglés"
      ],
-     "novedad": "9 dic 2026: ElevenAI, su app de escritorio para dictar y tomar notas de reuniones, abre en acceso anticipado: solo Mac y gratis mientras dure la prueba. Antes, 4 dic: cierra Voiceover Studio.",
+     "novedad": "16 dic 2026: Voice Design v4: describes con palabras la voz que quieres (acento de una región concreta, susurro, voz ronca) y la crea; también mejora una voz existente y le quita el ruido de fondo. Disponible ya en la web y en la API. 9 dic: ElevenAI, app de dictado para Mac, en acceso anticipado.",
      "web": "https://elevenlabs.io",
      "verificado": true,
-     "actualizado": "2026-12-13",
+     "actualizado": "2026-12-20",
      "dominio": "elevenlabs.io",
      "gratisTipo": "limitado",
      "gratisTxt": "Unos 10 minutos de voz al mes, sin uso comercial.",
@@ -6282,10 +6282,10 @@
       "Pensar en voz alta",
       "Preguntar una receta mientras cocinas"
      ],
-     "novedad": "11 dic 2026 (anunciado por OpenAI): desaparecen los modos de voz «Avanzado» y «Estándar» y todos pasan a la voz GPT-Live. 15 oct 2026: GPT-Live-1.1, con 13 voces nuevas y mejor pronunciación en otros idiomas.",
+     "novedad": "18 dic 2026: llega GPT-Live-1.2 con vídeo en directo: mientras hablas puedes enseñarle algo con la cámara del móvil o compartir la pantalla (Plus, Pro y empresas). Free y Go usan GPT-Live-1.2 Quip. Hay 15 voces nuevas (41 en total, en 11 idiomas). 11 dic: desaparecen los modos «Avanzado» y «Estándar».",
      "web": "https://chatgpt.com",
      "verificado": true,
-     "actualizado": "2026-12-06",
+     "actualizado": "2026-12-20",
      "dominio": "chatgpt.com",
      "gratisTipo": "util",
      "gratisTxt": "Conversación por voz gratis con límites diarios.",
@@ -7520,7 +7520,7 @@
      "consumoTxt": "Se paga según lo que uses (por imagen, por minuto o por texto). El coste real depende de cuánto trabajes con ella."
     }
    ],
-   "actualizado": "2026-12-13",
+   "actualizado": "2026-12-20",
    "id": "voz",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
@@ -7561,10 +7561,10 @@
       "Arreglar errores",
       "Entender un proyecto"
      ],
-     "novedad": "23 nov 2026: llega Claude Ship (planes Team y Enterprise): agentes que revisan, arreglan y aprueban cambios de código en GitHub, con el nuevo comando /ship. 9 nov 2026: llega Claude Fable 5.2, más rápido y mejor programando, con un «modo rápido» en Claude Code. Oct 2026: Sonnet 5.5 pasa a ser el modelo por defecto y llegan los «Mods» para personalizarlo.",
+     "novedad": "15 dic 2026 (según la prensa): ya puedes hablar con Claude Code por voz en la web y en la app de escritorio (beta en Pro, Max, Ultra y Team). 23 nov 2026: llega Claude Ship (Team y Enterprise), agentes que revisan y arreglan cambios en GitHub.",
      "web": "https://claude.com/claude-code",
      "verificado": true,
-     "actualizado": "2026-11-29",
+     "actualizado": "2026-12-20",
      "dominio": "claude.com",
      "gratisTipo": "no",
      "gratisTxt": "Incluido en Claude Pro (unos 22 €/mes) o superior.",
@@ -8027,10 +8027,10 @@
       "Bot de Telegram",
       "Web para reservar citas"
      ],
-     "novedad": "12 nov 2026: el agente puede crear campañas de Google Ads (Pro) y, en EE. UU., comprar suministros para tu negocio con tu permiso (Core y Pro). 23 oct: un agente vigila tu app publicada y propone arreglos.",
+     "novedad": "16 dic 2026: Replit compra Cline, el asistente de programación de código abierto, y estrena revisión automática de código en GitHub para empresas. 12 nov 2026: el agente puede crear campañas de Google Ads (Pro).",
      "web": "https://replit.com",
      "verificado": true,
-     "actualizado": "2026-11-14",
+     "actualizado": "2026-12-20",
      "dominio": "replit.com",
      "gratisTipo": "util",
      "gratisTxt": "Créditos diarios para el agente con tope mensual y 1 app publicada con el sello de Replit.",
@@ -8203,7 +8203,7 @@
      "nombre": "Cline",
      "empresa": "Cline",
      "precio": "freemium",
-     "precioTxt": "Gratis (pagas el modelo que uses) · ClinePass opcional 9,99 $/mes · Enterprise a medida",
+     "precioTxt": "Gratis y de código abierto (pagas el modelo que uses, con tu propia clave) · ClinePass y créditos de Cline: sin altas nuevas desde el 16 dic 2026 y se apagan el 15 ene 2027",
      "nivel": 3,
      "nota": 70,
      "desc": "Agente de código abierto dentro de VS Code.",
@@ -8213,13 +8213,13 @@
       "Usar el modelo que prefieras",
       "Crear una función nueva en VS Code"
      ],
-     "novedad": "",
+     "novedad": "16 dic 2026: Replit compra Cline. La extensión sigue gratis y de código abierto, pero ya no se puede contratar ClinePass ni comprar créditos; los que ya tengas funcionan hasta el 15 de enero de 2027 (los planes Teams se devuelven).",
      "web": "https://cline.bot",
      "verificado": true,
-     "actualizado": "2026-10-31",
+     "actualizado": "2026-12-20",
      "dominio": "cline.bot",
      "gratisTipo": "libre",
-     "gratisTxt": "La extensión es gratis y de código abierto; solo pagas lo que gaste el modelo de IA (con tu propia clave o a precio de coste con Cline).",
+     "gratisTxt": "La extensión sigue gratis y de código abierto: la usas con tu propia clave de un proveedor (por ejemplo OpenRouter, con modelos gratis con límite diario) o con modelos en tu equipo (Ollama o LM Studio).",
      "plataformas": [
       "escritorio"
      ],
@@ -8240,9 +8240,9 @@
      ],
      "slug": "cline",
      "afiliado": "",
-     "precioMes": 10,
+     "precioMes": 0,
      "consumo": "uso",
-     "consumoTxt": "Lo que pagas depende de cuánto uses el modelo de IA: una tarea larga puede salir cara. ClinePass da una cuota fija para modelos abiertos, con límites cada 5 horas, por semana y por mes."
+     "consumoTxt": "Lo que pagas depende de cuánto uses el modelo de IA que conectes: una tarea larga puede salir cara. ClinePass y los créditos de Cline dejan de funcionar el 15 de enero de 2027."
     },
     {
      "id": "codigo-16",
@@ -8944,7 +8944,7 @@
      "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
     }
    ],
-   "actualizado": "2026-12-13",
+   "actualizado": "2026-12-20",
    "id": "codigo",
    "empieza": {
     "titulo": "¿No sabes programar? Empieza por estas",
@@ -8986,10 +8986,10 @@
       "Podcast de tus apuntes",
       "Preparar una reunión"
      ],
-     "novedad": "9 dic 2026: el chat pasa a Gemini 4 (para suscriptores de Google AI): menos errores, más citas y respuestas más rápidas. Para todos: un interruptor para que responda solo con tus fuentes, sin buscar en internet.",
+     "novedad": "16 dic 2026: llegan en beta los «resúmenes de audio inmersivos», con música, efectos y varias voces, a partir de tus apuntes (mayores de 18, en las próximas semanas). 9 dic: el chat pasa a Gemini 4 para suscriptores y un interruptor permite responder solo con tus fuentes.",
      "web": "https://notebooklm.google",
      "verificado": true,
-     "actualizado": "2026-12-13",
+     "actualizado": "2026-12-20",
      "dominio": "notebooklm.google",
      "gratisTipo": "util",
      "gratisTxt": "Gratis con límites amplios; más con Google AI Pro.",
@@ -10377,7 +10377,7 @@
      "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
     }
    ],
-   "actualizado": "2026-12-13",
+   "actualizado": "2026-12-20",
    "id": "estudio",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
@@ -11491,7 +11491,7 @@
      "nombre": "Manus",
      "empresa": "Manus",
      "precio": "freemium",
-     "precioTxt": "Gratis limitado · Pro 20 $/mes (4.000 créditos) o 40 $/mes (8.000 créditos)",
+     "precioTxt": "Gratis limitado · Pro desde 20 $/mes (4.000 créditos) o 40 $/mes (8.000 créditos) · Team desde 20 $/mes por persona (17 % menos en pago anual)",
      "nivel": 2,
      "nota": 74,
      "desc": "Agente que ejecuta tareas completas: investiga, crea archivos y webs.",
@@ -11504,10 +11504,10 @@
      "novedad": "",
      "web": "https://manus.im",
      "verificado": true,
-     "actualizado": "2026-10-04",
+     "actualizado": "2026-12-20",
      "dominio": "manus.im",
      "gratisTipo": "limitado",
-     "gratisTxt": "300 créditos al día (máximo 1.500 al mes) y 1.000 de regalo al registrarte: da para pocas tareas.",
+     "gratisTxt": "300 créditos al día y una sola tarea a la vez: da para pocas tareas.",
      "plataformas": [
       "web",
       "movil"
@@ -11538,7 +11538,7 @@
      "nombre": "Genspark",
      "empresa": "Genspark",
      "precio": "freemium",
-     "precioTxt": "Gratis limitado · Plus 24,99 $/mes",
+     "precioTxt": "Gratis limitado · Plus 24,99 $/mes (19,99 $/mes en pago anual: 239,99 $/año) · Pro 249,99 $/mes (199,99 $/mes anual) · Team 40 $/mes por persona (35 $ anual) · Enterprise a medida",
      "nivel": 1,
      "nota": 78,
      "desc": "Agente todo en uno: presentaciones, hojas de cálculo e investigación.",
@@ -11551,10 +11551,10 @@
      "novedad": "",
      "web": "https://www.genspark.ai",
      "verificado": true,
-     "actualizado": "2026-10-03",
+     "actualizado": "2026-12-20",
      "dominio": "genspark.ai",
      "gratisTipo": "limitado",
-     "gratisTxt": "100 créditos al día hasta agotar un cupo total; después se acaban del todo.",
+     "gratisTxt": "100 créditos al día hasta agotar un cupo total; las imágenes llevan marca de agua y no se pueden descargar ni exportar archivos.",
      "plataformas": [
       "web",
       "movil"
@@ -11578,7 +11578,7 @@
      "afiliado": "",
      "precioMes": 25,
      "consumo": "creditos",
-     "consumoTxt": "Plus da 10.000 créditos al mes y cada tarea gasta bastantes. Si trabajas mucho, tendrás que subir de plan."
+     "consumoTxt": "Plus da desde 10.000 créditos al mes y cada tarea gasta bastantes. Si trabajas mucho, tendrás que subir de plan."
     },
     {
      "id": "trabajo-26",
@@ -11818,7 +11818,7 @@
      "consumoTxt": "La licencia cubre el uso diario, pero desde octubre de 2026 las funciones avanzadas (agentes como Cowork) se cobran aparte con créditos según el uso."
     }
    ],
-   "actualizado": "2026-12-13",
+   "actualizado": "2026-12-20",
    "id": "trabajo",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",

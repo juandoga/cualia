@@ -63,6 +63,12 @@
     "precioTxt": "Gratis · Pro 20 $/mes",
     "gratisTipo": "util",
     "gratisTxt": "Búsquedas ilimitadas; pocas búsquedas «Pro» al día."
+   },
+   {
+    "fecha": "2026-12-20",
+    "precioTxt": "Gratis · Pro 20 $/mes · Max (uso avanzado) · Education Pro 10 $/mes para estudiantes verificados · Enterprise Pro desde 40 $/mes por persona",
+    "gratisTipo": "util",
+    "gratisTxt": "Búsquedas normales ilimitadas; 3 búsquedas «Pro» al día y 1 investigación a fondo al mes."
    }
   ],
   "chat-06": [
@@ -979,6 +985,12 @@
     "precioTxt": "Gratis limitado · Starter 15 $/mes",
     "gratisTipo": "limitado",
     "gratisTxt": "60 créditos al mes (1 crédito = 1 minuto de vídeo), con marca de agua y clips que caducan a los 3 días."
+   },
+   {
+    "fecha": "2026-12-20",
+    "precioTxt": "Gratis limitado · Starter 15 $/mes (solo pago mensual) · Pro 29 $/mes (14,50 $/mes en pago anual: 174 $/año) · Business a medida",
+    "gratisTipo": "limitado",
+    "gratisTxt": "60 créditos al mes (1 crédito = 1 minuto de vídeo), hasta 1080p, con marca de agua; los clips solo se pueden exportar durante 3 días."
    }
   ],
   "video-17": [
@@ -1553,6 +1565,12 @@
     "precioTxt": "Gratis para empezar · planes mensuales o anuales y pago por proyecto (precios en su web)",
     "gratisTipo": "limitado",
     "gratisTxt": "Se puede empezar gratis; quien tenía la cuenta gratis antigua recibe 200 créditos (cada minuto de una pista separada gasta 10)."
+   },
+   {
+    "fecha": "2026-12-20",
+    "precioTxt": "Gratis para empezar · planes para creadores habituales y para uso intensivo (mensual o anual; la web no muestra el precio sin entrar) · pago por proyecto · Enterprise a medida",
+    "gratisTipo": "limitado",
+    "gratisTxt": "Se puede empezar gratis; quien tenía la cuenta gratis antigua recibe 200 créditos (cada minuto de una pista separada gasta 10)."
    }
   ],
   "voz-01": [
@@ -2105,6 +2123,12 @@
     "precioTxt": "Gratis (pagas el modelo que uses) · ClinePass opcional 9,99 $/mes · Enterprise a medida",
     "gratisTipo": "libre",
     "gratisTxt": "La extensión es gratis y de código abierto; solo pagas lo que gaste el modelo de IA (con tu propia clave o a precio de coste con Cline)."
+   },
+   {
+    "fecha": "2026-12-20",
+    "precioTxt": "Gratis y de código abierto (pagas el modelo que uses, con tu propia clave) · ClinePass y créditos de Cline: sin altas nuevas desde el 16 dic 2026 y se apagan el 15 ene 2027",
+    "gratisTipo": "libre",
+    "gratisTxt": "La extensión sigue gratis y de código abierto: la usas con tu propia clave de un proveedor (por ejemplo OpenRouter, con modelos gratis con límite diario) o con modelos en tu equipo (Ollama o LM Studio)."
    }
   ],
   "codigo-16": [
@@ -3077,6 +3101,12 @@
     "precioTxt": "Gratis limitado · Pro 20 $/mes (4.000 créditos) o 40 $/mes (8.000 créditos)",
     "gratisTipo": "limitado",
     "gratisTxt": "300 créditos al día (máximo 1.500 al mes) y 1.000 de regalo al registrarte: da para pocas tareas."
+   },
+   {
+    "fecha": "2026-12-20",
+    "precioTxt": "Gratis limitado · Pro desde 20 $/mes (4.000 créditos) o 40 $/mes (8.000 créditos) · Team desde 20 $/mes por persona (17 % menos en pago anual)",
+    "gratisTipo": "limitado",
+    "gratisTxt": "300 créditos al día y una sola tarea a la vez: da para pocas tareas."
    }
   ],
   "trabajo-25": [
@@ -3091,6 +3121,12 @@
     "precioTxt": "Gratis limitado · Plus 24,99 $/mes",
     "gratisTipo": "limitado",
     "gratisTxt": "100 créditos al día hasta agotar un cupo total; después se acaban del todo."
+   },
+   {
+    "fecha": "2026-12-20",
+    "precioTxt": "Gratis limitado · Plus 24,99 $/mes (19,99 $/mes en pago anual: 239,99 $/año) · Pro 249,99 $/mes (199,99 $/mes anual) · Team 40 $/mes por persona (35 $ anual) · Enterprise a medida",
+    "gratisTipo": "limitado",
+    "gratisTxt": "100 créditos al día hasta agotar un cupo total; las imágenes llevan marca de agua y no se pueden descargar ni exportar archivos."
    }
   ],
   "trabajo-26": [
