@@ -1123,6 +1123,12 @@
     "precioTxt": "Prueba gratis 14 días · Lite, Pro y Advanced (mensual o anual con descuento) · Enterprise a medida",
     "gratisTipo": "prueba",
     "gratisTxt": "Prueba de 14 días con marca de agua a pantalla completa."
+   },
+   {
+    "fecha": "2026-12-27",
+    "precioTxt": "Prueba gratis 14 días · Lite, Pro y Advanced (mensual o anual con descuento) · Enterprise a medida",
+    "gratisTipo": "prueba",
+    "gratisTxt": "Prueba de 14 días con marca de agua a pantalla completa; los vídeos duran como máximo 5 minutos."
    }
   ],
   "video-26": [
@@ -2763,6 +2769,12 @@
    {
     "fecha": "2026-12-13",
     "precioTxt": "Gratis · planes de pago mensuales o anuales (el precio cambia según dónde lo compres)",
+    "gratisTipo": "util",
+    "gratisTxt": "Plan Brainly Basic gratis para siempre, con límites; prueba de 7 días de los planes de pago."
+   },
+   {
+    "fecha": "2026-12-27",
+    "precioTxt": "Gratis · Brainly Plus y Brainly Tutor (pago mensual o anual; el precio cambia según dónde lo compres)",
     "gratisTipo": "util",
     "gratisTxt": "Plan Brainly Basic gratis para siempre, con límites; prueba de 7 días de los planes de pago."
    }

@@ -1,13 +1,38 @@
 {
  "meta": {
-  "ultimaRevision": "2026-12-20",
-  "proximaRevision": "2026-12-27",
+  "ultimaRevision": "2026-12-27",
+  "proximaRevision": "2027-01-03",
   "frecuencia": "semanal",
   "totalFichas": 240,
   "nombre": "Cualia",
   "formulaNota": "calidad×4 + versatilidad×2 + facilidad×2 + precio×2"
  },
  "novedades": [
+  {
+   "fecha": "2026-12-27",
+   "ia": "Cualia",
+   "texto": "Revisión: 2 fichas verificadas con fuentes oficiales (D-ID y Brainly); Claude estrena Opus 5.6 y Sonnet 5.6; ChatGPT ya crea sonidos y música instrumental; Meta lanza Muse Network; y Suno estrena v6.1."
+  },
+  {
+   "fecha": "2026-12-24",
+   "ia": "ChatGPT",
+   "texto": "ChatGPT crea efectos de sonido, ambientes, música instrumental y voces a partir de una descripción (planes de pago, web y escritorio)."
+  },
+  {
+   "fecha": "2026-12-21",
+   "ia": "Claude",
+   "texto": "Llegan Claude Opus 5.6 y Sonnet 5.6: Sonnet 5.6 es el nuevo modelo gratis y los planes de pago tienen hasta el doble de uso hasta el 3 de enero."
+  },
+  {
+   "fecha": "2026-12-21",
+   "ia": "Claude Code",
+   "texto": "Opus 5.6 y Sonnet 5.6 ya disponibles en Claude Code con los planes de pago."
+  },
+  {
+   "fecha": "2026-12-21",
+   "ia": "Meta AI",
+   "texto": "Muse Network: tu agente Muse se coordina con el de tus contactos para planes y calendarios, siempre con tu permiso."
+  },
   {
    "fecha": "2026-12-20",
    "ia": "Cualia",
@@ -47,6 +72,11 @@
    "fecha": "2026-12-15",
    "ia": "Veo 3.1",
    "texto": "Google Flow prueba un agente que monta vídeos de varias tomas de hasta 60 segundos (solo Google AI Ultra)."
+  },
+  {
+   "fecha": "2026-12-14",
+   "ia": "Suno",
+   "texto": "Nuevos modelos v6.1 y v6.1-wild, con voces más limpias y más control, para suscriptores."
   },
   {
    "fecha": "2026-12-14",
@@ -277,36 +307,6 @@
    "fecha": "2026-11-24",
    "ia": "Midjourney",
    "texto": "Niji 8: nuevo modelo de anime con modo HD y páginas de cómic."
-  },
-  {
-   "fecha": "2026-11-24",
-   "ia": "Wispr Flow",
-   "texto": "Canto-2: dictado con menos errores y mejor con nombres difíciles."
-  },
-  {
-   "fecha": "2026-11-24",
-   "ia": "Fish Audio",
-   "texto": "Agentes de voz y modelo Live 3 que escucha y habla a la vez."
-  },
-  {
-   "fecha": "2026-11-24",
-   "ia": "Microsoft 365 Copilot",
-   "texto": "Copilot en Excel: tareas de contabilidad y uso en libros de solo lectura."
-  },
-  {
-   "fecha": "2026-11-23",
-   "ia": "Claude Code",
-   "texto": "Claude Ship: agentes que revisan y arreglan cambios de código en GitHub (Team y Enterprise)."
-  },
-  {
-   "fecha": "2026-11-23",
-   "ia": "ElevenLabs Music",
-   "texto": "El modelo antiguo music_v1 se retirará el 31 de enero de 2027."
-  },
-  {
-   "fecha": "2026-11-23",
-   "ia": "Zapier",
-   "texto": "Hasta el 5 de enero, usar Zapier desde asistentes de IA no gasta tareas."
   }
  ],
  "cats": [
@@ -331,10 +331,10 @@
       "Resumir un PDF",
       "Planificar un viaje"
      ],
-     "novedad": "18 dic 2026: nueva voz GPT-Live-1.2: en el móvil puedes enseñarle lo que ves con la cámara o compartir la pantalla mientras hablas (Plus, Pro y empresas); en Free y Go llega la versión «Quip», también mejorada. 2 dic: los «dots» (agentes que trabajan en segundo plano) llegan a más planes.",
+     "novedad": "24 dic 2026: ChatGPT ya crea efectos de sonido, ambientes, música instrumental y voces a partir de una descripción (todos los planes de pago, en la web y el escritorio). 18 dic: nueva voz GPT-Live-1.2: en el móvil puedes enseñarle lo que ves con la cámara mientras hablas (Plus, Pro y empresas).",
      "web": "https://chatgpt.com",
      "verificado": true,
-     "actualizado": "2026-12-20",
+     "actualizado": "2026-12-27",
      "dominio": "chatgpt.com",
      "gratisTipo": "util",
      "gratisTxt": "Chat ilimitado con el modelo básico; límites diarios en el modelo avanzado, imágenes y archivos.",
@@ -384,6 +384,10 @@
       {
        "cat": "codigo",
        "txt": "Incluye Codex, su agente de programación, en la app de escritorio."
+      },
+      {
+       "cat": "musica",
+       "txt": "En los planes de pago crea efectos de sonido, ambientes y música instrumental a partir de una descripción."
       }
      ]
     },
@@ -402,10 +406,10 @@
       "Analizar un contrato",
       "Crear una pequeña web"
      ],
-     "novedad": "17 dic 2026: el dictado pasa de 23 a 60 idiomas en todos los planes y el modo voz de 15 a 50 (español en beta). Nuevo «Quick write» en la app de escritorio (también gratis): dictas en cualquier app y Claude redacta o corrige el texto. Traducción en directo de conversaciones en el móvil (Pro, Max y Ultra). 10 dic: sale de pruebas Claude Duet (aún no en la UE).",
+     "novedad": "21 dic 2026: llegan Claude Opus 5.6 y Sonnet 5.6. Sonnet 5.6 pasa a ser el modelo del plan gratis y Opus 5.6 está en los planes de pago, que además tienen hasta el doble de uso hasta el 3 de enero. 17 dic: el dictado pasa a 60 idiomas y el modo voz a 50 (español en beta).",
      "web": "https://claude.ai",
      "verificado": true,
-     "actualizado": "2026-12-20",
+     "actualizado": "2026-12-27",
      "dominio": "claude.ai",
      "gratisTipo": "util",
      "gratisTxt": "Uso diario con límite de mensajes que se renueva cada pocas horas.",
@@ -683,10 +687,10 @@
       "Crear una imagen para una felicitación",
       "Ideas de planes"
      ],
-     "novedad": "7 dic 2026: Muse, el agente personal de Meta, llega a la UE (mayores de 18) en iOS, Android, la web y WhatsApp. Gratis para la mayoría de usos, con planes de pago opcionales sin precio publicado.",
+     "novedad": "21 dic 2026: llega Muse Network: tu Muse puede coordinarse con el de tus contactos de confianza para quedar, cuadrar calendarios o hacer recordatorios, y podéis compartir espacios de trabajo. Tú apruebas lo que comparte. Llegará también a WhatsApp. 7 dic: Muse llega a la UE.",
      "web": "https://www.meta.ai",
      "verificado": true,
-     "actualizado": "2026-12-13",
+     "actualizado": "2026-12-27",
      "dominio": "meta.ai",
      "gratisTipo": "libre",
      "gratisTxt": "Gratis sin suscripción dentro de WhatsApp, Instagram y Facebook.",
@@ -1114,10 +1118,10 @@
       "Resumir notificaciones",
       "Limpiar una foto"
      ],
-     "novedad": "26 oct 2026: la nueva Siri AI ya entiende español (en beta), pero de momento no está disponible en la UE en iPhone, iPad ni Apple Watch.",
+     "novedad": "",
      "web": "https://www.apple.com/es/apple-intelligence/",
      "verificado": true,
-     "actualizado": "2026-10-31",
+     "actualizado": "2026-12-27",
      "dominio": "apple.com",
      "gratisTipo": "util",
      "gratisTxt": "Incluido en iPhone 15 Pro, iPhone 16 o posteriores, y en iPad y Mac con chip M1 o posterior. Las funciones en la nube tienen un límite al día; Apple avisa de que más uso será de pago en el futuro.",
@@ -1802,7 +1806,7 @@
      "consumoTxt": "Pagas una cuota al año o una licencia única; si conectas modelos online con tu propia clave, ese servicio te cobra aparte."
     }
    ],
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-27",
    "id": "chat",
    "empieza": {
     "titulo": "¿Es tu primera vez? Empieza por una de estas",
@@ -4410,11 +4414,11 @@
      ],
      "novedad": "",
      "web": "https://www.d-id.com",
-     "verificado": false,
-     "actualizado": "2026-12-13",
+     "verificado": true,
+     "actualizado": "2026-12-27",
      "dominio": "d-id.com",
      "gratisTipo": "prueba",
-     "gratisTxt": "Prueba de 14 días con marca de agua a pantalla completa.",
+     "gratisTxt": "Prueba de 14 días con marca de agua a pantalla completa; los vídeos duran como máximo 5 minutos.",
      "plataformas": [
       "web",
       "movil"
@@ -4438,7 +4442,7 @@
      "afiliado": "",
      "precioMes": null,
      "consumo": "creditos",
-     "consumoTxt": "Funciona con créditos: cada crédito da hasta 15 segundos de vídeo y caducan cada mes. Si trabajas mucho, tendrás que subir de plan."
+     "consumoTxt": "Funciona con créditos: cada crédito da hasta 15 segundos de vídeo y no se acumulan de un mes a otro. Lite lleva el logo de D-ID en el vídeo; Pro y Advanced, una marca de IA más discreta."
     },
     {
      "id": "video-26",
@@ -4673,7 +4677,7 @@
      "consumoTxt": "Cada plan trae minutos al mes (Creator 25). Doblar gasta 1 minuto por minuto de vídeo y por idioma, y sincronizar labios 3 más; los minutos extra cuestan 3 $ (solo en planes altos)."
     }
    ],
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-27",
    "id": "video",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
@@ -4714,10 +4718,10 @@
       "Maqueta de una idea",
       "Jingle"
      ],
-     "novedad": "7 dic 2026: Suno anuncia para las próximas semanas «Liner Notes» (enlaces que muestran cuánto trabajo humano hay en una canción) y una insignia para canciones hechas en parte por personas. Antes, 2 dic: remezclas de villancicos.",
+     "novedad": "14 dic 2026: nuevos modelos v6.1 (más fiel a lo que pides, con voces e instrumentos más limpios) y v6.1-wild (más variado y creativo), para suscriptores. 7 dic: Suno anuncia «Liner Notes», que muestran cuánto trabajo humano hay en una canción.",
      "web": "https://suno.com",
      "verificado": true,
-     "actualizado": "2026-12-13",
+     "actualizado": "2026-12-27",
      "dominio": "suno.com",
      "gratisTipo": "limitado",
      "gratisTxt": "Unas 10 canciones al día, sin uso comercial y con descargas limitadas.",
@@ -6101,7 +6105,7 @@
      "consumoTxt": "Funciona con créditos: separar una pista gasta 10 créditos por minuto de audio. Si se acaban, hay que subir de plan o pagar por proyecto."
     }
    ],
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-27",
    "id": "musica",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
@@ -7561,10 +7565,10 @@
       "Arreglar errores",
       "Entender un proyecto"
      ],
-     "novedad": "15 dic 2026 (según la prensa): ya puedes hablar con Claude Code por voz en la web y en la app de escritorio (beta en Pro, Max, Ultra y Team). 23 nov 2026: llega Claude Ship (Team y Enterprise), agentes que revisan y arreglan cambios en GitHub.",
+     "novedad": "21 dic 2026: Opus 5.6 y Sonnet 5.6 ya funcionan en Claude Code (planes de pago); el «advisor» experimental se apaga el 5 de enero. 15 dic (según la prensa): ya puedes hablarle por voz en la web y en la app de escritorio (beta).",
      "web": "https://claude.com/claude-code",
      "verificado": true,
-     "actualizado": "2026-12-20",
+     "actualizado": "2026-12-27",
      "dominio": "claude.com",
      "gratisTipo": "no",
      "gratisTxt": "Incluido en Claude Pro (unos 22 €/mes) o superior.",
@@ -8944,11 +8948,11 @@
      "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
     }
    ],
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-27",
    "id": "codigo",
    "empieza": {
     "titulo": "¿No sabes programar? Empieza por estas",
-    "nota": "Las de la lista de abajo con nivel «Intermedio» o «Avanzado», como Claude Code o Cursor, están pensadas para programadores.",
+    "nota": "Las de la lista de abajo con nivel «Intermedio» o «Avanzado», como Claude Code o Grok Build, están pensadas para programadores.",
     "picks": [
      [
       "Claude",
@@ -9220,10 +9224,10 @@
       "Ver qué dicen otros estudios de un artículo",
       "Buscar citas fiables para un trabajo"
      ],
-     "novedad": "Oct 2026: las cuentas gratis dejan de tener créditos para usar Scite desde ChatGPT o Claude; hace falta pago o prueba.",
+     "novedad": "",
      "web": "https://scite.ai",
      "verificado": true,
-     "actualizado": "2026-12-06",
+     "actualizado": "2026-12-27",
      "dominio": "scite.ai",
      "gratisTipo": "prueba",
      "gratisTxt": "Prueba gratis de 7 días en Basic o Pro para usuarios nuevos.",
@@ -10334,7 +10338,7 @@
      "nombre": "Brainly",
      "empresa": "Brainly",
      "precio": "freemium",
-     "precioTxt": "Gratis · planes de pago mensuales o anuales (el precio cambia según dónde lo compres)",
+     "precioTxt": "Gratis · Brainly Plus y Brainly Tutor (pago mensual o anual; el precio cambia según dónde lo compres)",
      "nivel": 1,
      "nota": 58,
      "desc": "Comunidad de deberes con respuestas asistidas por IA.",
@@ -10346,8 +10350,8 @@
      ],
      "novedad": "",
      "web": "https://brainly.com",
-     "verificado": false,
-     "actualizado": "2026-12-13",
+     "verificado": true,
+     "actualizado": "2026-12-27",
      "dominio": "brainly.com",
      "gratisTipo": "util",
      "gratisTxt": "Plan Brainly Basic gratis para siempre, con límites; prueba de 7 días de los planes de pago.",
@@ -10374,10 +10378,10 @@
      "afiliado": "",
      "precioMes": null,
      "consumo": "fijo",
-     "consumoTxt": "Cuota fija: pagas lo mismo cada mes y para un uso normal no hay costes extra."
+     "consumoTxt": "Cuota fija. Brainly Tutor incluye todo lo de Plus y 20 sesiones al mes con expertos en directo."
     }
    ],
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-27",
    "id": "estudio",
    "empieza": {
     "titulo": "¿Empiezas? Prueba estas",
